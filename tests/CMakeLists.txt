@@ -11,6 +11,7 @@ target_sources(fe-test
         patricia.cpp
         profile.cpp
         test.cpp
+        uint128.cpp
         xtrie.cpp
 )
 target_link_libraries(fe-test
