@@ -72,7 +72,7 @@ var hierarchy =
     [ "fe::Ring&lt; T, N &gt;", "classfe_1_1Ring.html", null ],
     [ "fe::Ring&lt; T, 1 &gt;", "classfe_1_1Ring_3_01T_00_011_01_4.html", null ],
     [ "fe::Ring&lt; T, 2 &gt;", "classfe_1_1Ring_3_01T_00_012_01_4.html", null ],
-    [ "fe::RuntimeCast&lt; B &gt;", "classfe_1_1RuntimeCast.html", null ],
+    [ "fe::RuntimeCast", "classfe_1_1RuntimeCast.html", null ],
     [ "fe::Parser&lt; Tok, Tag, K, S &gt;::ScopedAnchor", "classfe_1_1Parser_1_1ScopedAnchor.html", null ],
     [ "fe::Patricia&lt; D, KT, K, N &gt;::Set", "classfe_1_1Patricia_1_1Set.html", null ],
     [ "fe::XTrie&lt; D, K, N &gt;::Set", "classfe_1_1XTrie_1_1Set.html", null ],

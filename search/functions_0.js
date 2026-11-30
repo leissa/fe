@@ -18,7 +18,7 @@ var searchData=
   ['append_15',['append',['../namespacefe_1_1utf8.html#aa8ae49725f0b51d0ff9c826a7268dfb0',1,'fe::utf8']]],
   ['arena_16',['Arena',['../classfe_1_1Arena.html#a31a9b29bc955003c0df7f4103bc434c1',1,'fe::Arena::Arena(const Arena &amp;)=delete'],['../classfe_1_1Arena.html#a6954c6cb8a60224261e98798a7cd5fda',1,'fe::Arena::Arena(size_t page_size=Default_Page_Size)'],['../classfe_1_1Arena.html#a35374c3e8e92a4510a78d2d51d24f5ec',1,'fe::Arena::Arena(Arena &amp;&amp;other) noexcept']]],
   ['arg_17',['arg',['../classfe_1_1Cli.html#a51f0af52c61264a2f7fb07fd3bbad3e8',1,'fe::Cli']]],
-  ['as_18',['as',['../classfe_1_1RuntimeCast.html#a1f2d655724345f4b4e0bc4540ea78554',1,'fe::RuntimeCast::as()'],['../classfe_1_1RuntimeCast.html#af077f6cb9aef8502e4c76674a3a2666d',1,'fe::RuntimeCast::as() const']]],
+  ['as_18',['as',['../classfe_1_1RuntimeCast.html#abac948bfb01a69d2b7aa37e0d518ee1f',1,'fe::RuntimeCast']]],
   ['assert_5femplace_19',['assert_emplace',['../namespacefe.html#a85bf1f70539ed76d548ac02c11c51231',1,'fe']]],
   ['assert_5flookup_20',['assert_lookup',['../namespacefe.html#aa5e09d6e60a63909052ada9602610354',1,'fe']]],
   ['at_5fleft_21',['at_left',['../classfe_1_1BiMap.html#a7f7cbd1beb6f69d42cf1505006d67553',1,'fe::BiMap::at_left()'],['../classfe_1_1BiNodeMap.html#ad1e5b73e42e0c347360436c38723cbe3',1,'fe::BiNodeMap::at_left()']]],

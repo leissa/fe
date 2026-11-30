@@ -166,12 +166,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('conceptfe_1_1N
 <div class="line"><span class="keyword">concept </span><a class="code hl_concept" href="conceptfe_1_1NodeSetable.html">NodeSetable</a> = <span class="keyword">requires</span>(T n) {</div>
 <div class="line">    { T::isa_node(n.node()) } -&gt; std::convertible_to&lt;bool&gt;;</div>
 <div class="line">}</div>
-<div class="ttc" id="aconceptfe_1_1NodeSetable_html"><div class="ttname"><a href="conceptfe_1_1NodeSetable.html">fe::NodeSetable</a></div><div class="ttdoc">Like Nodeable, but for a class that spans a set of node kinds instead of a single one.</div><div class="ttdef"><b>Definition</b> <a href="cast_8h_source.html#l00023">cast.h:23</a></div></div>
+<div class="ttc" id="aconceptfe_1_1NodeSetable_html"><div class="ttname"><a href="conceptfe_1_1NodeSetable.html">fe::NodeSetable</a></div><div class="ttdoc">Like Nodeable, but for a class that spans a set of node kinds instead of a single one.</div><div class="ttdef"><b>Definition</b> <a href="cast_8h_source.html#l00025">cast.h:25</a></div></div>
 </div><!-- fragment --><a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Like Nodeable, but for a class that spans a <em>set</em> of node kinds instead of a single one. </p>
 <p>Such a class declares <span class="tt">static constexpr bool isa_node(&lt;node type&gt;)</span> to decide membership. This keeps RuntimeCast::isa from falling back to a <span class="tt">dynamic_cast</span> for abstract bases that merely group nodes. </p>
 
-<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00023">23</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00025">25</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
 </div></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

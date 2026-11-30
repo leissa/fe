@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>FE: fe::RuntimeCast&lt; B &gt; Class Template Reference</title>
+<title>FE: fe::RuntimeCast Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript">
 // Doxygen no longer ships jQuery, but doxygen-awesome's extensions still expect it.
@@ -156,49 +156,38 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classfe_1_1Run
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="classfe_1_1RuntimeCast-members.html">List of all members</a>  </div>
-  <div class="headertitle"><div class="title">fe::RuntimeCast&lt; B &gt; Class Template Reference</div></div>
+  <div class="headertitle"><div class="title">fe::RuntimeCast Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>Inherit from this class using <a href="https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern">CRTP</a>, for some nice <span class="tt">dynamic_cast</span>-style wrappers.  
+<p>Inherit from this class for some nice <span class="tt">dynamic_cast</span>-style wrappers.  
  <a href="#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="cast_8h_source.html">fe/cast.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a1f2d655724345f4b4e0bc4540ea78554" id="r_a1f2d655724345f4b4e0bc4540ea78554"><td class="memTemplParams" colspan="2">template&lt;class T&gt; </td></tr>
-<tr class="memitem:a1f2d655724345f4b4e0bc4540ea78554 template"><td class="memItemLeft">T *&#160;</td><td class="memItemRight"><a class="el" href="#a1f2d655724345f4b4e0bc4540ea78554">as</a> ()</td></tr>
-<tr class="memdesc:a1f2d655724345f4b4e0bc4540ea78554"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">static_cast</span> with debug check.  <br /></td></tr>
-<tr class="memitem:a3a5b6b6c64212ac9ac33635730333bfa" id="r_a3a5b6b6c64212ac9ac33635730333bfa"><td class="memTemplParams" colspan="2">template&lt;class T&gt; </td></tr>
-<tr class="memitem:a3a5b6b6c64212ac9ac33635730333bfa template"><td class="memItemLeft">T *&#160;</td><td class="memItemRight"><a class="el" href="#a3a5b6b6c64212ac9ac33635730333bfa">isa</a> ()</td></tr>
-<tr class="memdesc:a3a5b6b6c64212ac9ac33635730333bfa"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">dynamic_cast</span>.  <br /></td></tr>
-<tr class="memitem:af077f6cb9aef8502e4c76674a3a2666d" id="r_af077f6cb9aef8502e4c76674a3a2666d"><td class="memTemplParams" colspan="2">template&lt;class T&gt; </td></tr>
-<tr class="memitem:af077f6cb9aef8502e4c76674a3a2666d template"><td class="memItemLeft">const T *&#160;</td><td class="memItemRight"><a class="el" href="#af077f6cb9aef8502e4c76674a3a2666d">as</a> () const</td></tr>
-<tr class="memdesc:af077f6cb9aef8502e4c76674a3a2666d"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">const</span> version.  <br /></td></tr>
-<tr class="memitem:a40e2312e4ad37c67c4f495ccb34349ba" id="r_a40e2312e4ad37c67c4f495ccb34349ba"><td class="memTemplParams" colspan="2">template&lt;class T&gt; </td></tr>
-<tr class="memitem:a40e2312e4ad37c67c4f495ccb34349ba template"><td class="memItemLeft">const T *&#160;</td><td class="memItemRight"><a class="el" href="#a40e2312e4ad37c67c4f495ccb34349ba">isa</a> () const</td></tr>
-<tr class="memdesc:a40e2312e4ad37c67c4f495ccb34349ba"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">const</span> version.  <br /></td></tr>
-<tr class="memitem:af6e18978dbdfb3a93e82fcf85acfc860" id="r_af6e18978dbdfb3a93e82fcf85acfc860"><td class="memTemplParams" colspan="2">template&lt;class T, class... Args&gt; </td></tr>
-<tr class="memitem:af6e18978dbdfb3a93e82fcf85acfc860 template"><td class="memItemLeft">T *&#160;</td><td class="memItemRight"><a class="el" href="#af6e18978dbdfb3a93e82fcf85acfc860">expect</a> (<a class="el" href="namespacefe_1_1term.html#aa1e2ea2aa40fc5132b2c7364ee4467d8">cite_string</a>&lt; Args... &gt; fmt, Args &amp;&amp;... args)</td></tr>
-<tr class="memdesc:af6e18978dbdfb3a93e82fcf85acfc860"><td class="mdescLeft">&#160;</td><td class="mdescRight">Like <a class="el" href="#a1f2d655724345f4b4e0bc4540ea78554" title="static_cast with debug check.">as()</a> but - instead of merely asserting via <a class="el" href="#a3a5b6b6c64212ac9ac33635730333bfa" title="dynamic_cast.">isa()</a> in <span class="tt">Debug</span> builds - throws a <span class="tt">std::logic_error</span> with a formatted message when the cast fails.  <br /></td></tr>
-<tr class="memitem:a3ef168c16b92f5e09a9a9d8cabf85f67" id="r_a3ef168c16b92f5e09a9a9d8cabf85f67"><td class="memTemplParams" colspan="2">template&lt;class T, class... Args&gt; </td></tr>
-<tr class="memitem:a3ef168c16b92f5e09a9a9d8cabf85f67 template"><td class="memItemLeft">const T *&#160;</td><td class="memItemRight"><a class="el" href="#a3ef168c16b92f5e09a9a9d8cabf85f67">expect</a> (<a class="el" href="namespacefe_1_1term.html#aa1e2ea2aa40fc5132b2c7364ee4467d8">cite_string</a>&lt; Args... &gt; fmt, Args &amp;&amp;... args) const</td></tr>
-<tr class="memdesc:a3ef168c16b92f5e09a9a9d8cabf85f67"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">const</span> version.  <br /></td></tr>
+<tr class="memitem:abac948bfb01a69d2b7aa37e0d518ee1f" id="r_abac948bfb01a69d2b7aa37e0d518ee1f"><td class="memTemplParams" colspan="2">template&lt;class T&gt; </td></tr>
+<tr class="memitem:abac948bfb01a69d2b7aa37e0d518ee1f template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#abac948bfb01a69d2b7aa37e0d518ee1f">as</a> (this auto &amp;self)</td></tr>
+<tr class="memdesc:abac948bfb01a69d2b7aa37e0d518ee1f"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">static_cast</span> with debug check.  <br /></td></tr>
+<tr class="memitem:a334b0797676cb9134f482ffec29c1c0e" id="r_a334b0797676cb9134f482ffec29c1c0e"><td class="memTemplParams" colspan="2">template&lt;class T&gt; </td></tr>
+<tr class="memitem:a334b0797676cb9134f482ffec29c1c0e template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a334b0797676cb9134f482ffec29c1c0e">isa</a> (this auto &amp;self)</td></tr>
+<tr class="memdesc:a334b0797676cb9134f482ffec29c1c0e"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">dynamic_cast</span>.  <br /></td></tr>
+<tr class="memitem:afa242ef5cfebd720192304aa5052c4b3" id="r_afa242ef5cfebd720192304aa5052c4b3"><td class="memTemplParams" colspan="2">template&lt;class T, class S, class... Args&gt; </td></tr>
+<tr class="memitem:afa242ef5cfebd720192304aa5052c4b3 template"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#afa242ef5cfebd720192304aa5052c4b3">expect</a> (this S &amp;self, <a class="el" href="namespacefe_1_1term.html#aa1e2ea2aa40fc5132b2c7364ee4467d8">cite_string</a>&lt; Args... &gt; fmt, Args &amp;&amp;... args)</td></tr>
+<tr class="memdesc:afa242ef5cfebd720192304aa5052c4b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Like <a class="el" href="#abac948bfb01a69d2b7aa37e0d518ee1f" title="static_cast with debug check.">as()</a> but - instead of merely asserting via <a class="el" href="#a334b0797676cb9134f482ffec29c1c0e" title="dynamic_cast.">isa()</a> in <span class="tt">Debug</span> builds - throws a <span class="tt">std::logic_error</span> with a formatted message when the cast fails.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;class B&gt;<br />
-class fe::RuntimeCast&lt; B &gt;</div><p>Inherit from this class using <a href="https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern">CRTP</a>, for some nice <span class="tt">dynamic_cast</span>-style wrappers. </p>
+<div class="textblock"><p>Inherit from this class for some nice <span class="tt">dynamic_cast</span>-style wrappers. </p>
+<p>Each one deduces <span class="tt">this S&amp; self</span> and yields a <span class="tt">const T*</span> if <span class="tt">self</span> is <span class="tt">const</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00030">30</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00031">31</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a1f2d655724345f4b4e0bc4540ea78554" name="a1f2d655724345f4b4e0bc4540ea78554"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1f2d655724345f4b4e0bc4540ea78554">&#9670;&#160;</a></span>as() <span class="overload">[1/2]</span></h2>
+<a id="abac948bfb01a69d2b7aa37e0d518ee1f" name="abac948bfb01a69d2b7aa37e0d518ee1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abac948bfb01a69d2b7aa37e0d518ee1f">&#9670;&#160;</a></span>as()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<div class="memtemplate">
-template&lt;class B&gt; </div>
 <div class="memtemplate">
 template&lt;class T&gt; </div>
 <table class="mlabels">
@@ -206,9 +195,9 @@ template&lt;class T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">T * <a class="el" href="classfe_1_1RuntimeCast.html">fe::RuntimeCast</a>&lt; B &gt;::as </td>
+          <td class="memname">auto fe::RuntimeCast::as </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">this auto &amp;</td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -221,65 +210,29 @@ template&lt;class T&gt; </div>
 
 <p><span class="tt">static_cast</span> with debug check. </p>
 
-<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00034">34</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
-
-<p class="reference">References <a class="el" href="cast_8h_source.html#l00039">isa()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="cast_8h_source.html#l00049">as()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00035">35</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
 
 </div>
 </div>
-<a id="af077f6cb9aef8502e4c76674a3a2666d" name="af077f6cb9aef8502e4c76674a3a2666d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af077f6cb9aef8502e4c76674a3a2666d">&#9670;&#160;</a></span>as() <span class="overload">[2/2]</span></h2>
+<a id="afa242ef5cfebd720192304aa5052c4b3" name="afa242ef5cfebd720192304aa5052c4b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa242ef5cfebd720192304aa5052c4b3">&#9670;&#160;</a></span>expect()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class B&gt; </div>
-<div class="memtemplate">
-template&lt;class T&gt; </div>
+template&lt;class T, class S, class... Args&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const T * <a class="el" href="classfe_1_1RuntimeCast.html">fe::RuntimeCast</a>&lt; B &gt;::as </td>
+          <td class="memname">auto fe::RuntimeCast::expect </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
+          <td class="paramtype">this S &amp;</td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
         </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><span class="tt">const</span> version. </p>
-
-<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00049">49</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
-
-<p class="reference">References <a class="el" href="cast_8h_source.html#l00034">as()</a>.</p>
-
-</div>
-</div>
-<a id="af6e18978dbdfb3a93e82fcf85acfc860" name="af6e18978dbdfb3a93e82fcf85acfc860"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af6e18978dbdfb3a93e82fcf85acfc860">&#9670;&#160;</a></span>expect() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;class B&gt; </div>
-<div class="memtemplate">
-template&lt;class T, class... Args&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
         <tr>
-          <td class="memname">T * <a class="el" href="classfe_1_1RuntimeCast.html">fe::RuntimeCast</a>&lt; B &gt;::expect </td>
-          <td>(</td>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype"><a class="el" href="namespacefe_1_1term.html#aa1e2ea2aa40fc5132b2c7364ee4467d8">cite_string</a>&lt; Args... &gt;</td>          <td class="paramname"><span class="paramname"><em>fmt</em></span>, </td>
         </tr>
         <tr>
@@ -295,63 +248,20 @@ template&lt;class T, class... Args&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Like <a class="el" href="#a1f2d655724345f4b4e0bc4540ea78554" title="static_cast with debug check.">as()</a> but - instead of merely asserting via <a class="el" href="#a3a5b6b6c64212ac9ac33635730333bfa" title="dynamic_cast.">isa()</a> in <span class="tt">Debug</span> builds - throws a <span class="tt">std::logic_error</span> with a formatted message when the cast fails. </p>
-<p><code class="param">fmt</code> / <code class="param">args</code> describe what was expected: a plain string works, as does a <a class="el" href="namespacefe_1_1term.html#aa1e2ea2aa40fc5132b2c7364ee4467d8" title="A std::format_string whose backticks delimit a  `citation`  while those of its arguments are data.">fe::cite_string</a> plus arguments. If <span class="tt">B</span> is <span class="tt">std::formattable</span>, the offending object is appended to the message as a <span class="tt"> `citation` </span>. </p>
+<p>Like <a class="el" href="#abac948bfb01a69d2b7aa37e0d518ee1f" title="static_cast with debug check.">as()</a> but - instead of merely asserting via <a class="el" href="#a334b0797676cb9134f482ffec29c1c0e" title="dynamic_cast.">isa()</a> in <span class="tt">Debug</span> builds - throws a <span class="tt">std::logic_error</span> with a formatted message when the cast fails. </p>
+<p><code class="param">fmt</code> / <code class="param">args</code> describe what was expected: a plain string works, as does a <a class="el" href="namespacefe_1_1term.html#aa1e2ea2aa40fc5132b2c7364ee4467d8" title="A std::format_string whose backticks delimit a  `citation`  while those of its arguments are data.">fe::cite_string</a> plus arguments. If <span class="tt">const S*</span> is <span class="tt">std::formattable</span>, the offending object is appended to the message as a <span class="tt"> `citation` </span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00058">58</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00052">52</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
 
-<p class="reference">References <a class="el" href="term_8h_source.html#l00242">fe::format_cite()</a>, <a class="el" href="cast_8h_source.html#l00039">isa()</a>, and <a class="el" href="term_8h_source.html#l00274">fe::throwf()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="cast_8h_source.html#l00069">expect()</a>.</p>
+<p class="reference">References <a class="el" href="term_8h_source.html#l00242">fe::format_cite()</a>, and <a class="el" href="term_8h_source.html#l00274">fe::throwf()</a>.</p>
 
 </div>
 </div>
-<a id="a3ef168c16b92f5e09a9a9d8cabf85f67" name="a3ef168c16b92f5e09a9a9d8cabf85f67"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3ef168c16b92f5e09a9a9d8cabf85f67">&#9670;&#160;</a></span>expect() <span class="overload">[2/2]</span></h2>
+<a id="a334b0797676cb9134f482ffec29c1c0e" name="a334b0797676cb9134f482ffec29c1c0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a334b0797676cb9134f482ffec29c1c0e">&#9670;&#160;</a></span>isa()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<div class="memtemplate">
-template&lt;class B&gt; </div>
-<div class="memtemplate">
-template&lt;class T, class... Args&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const T * <a class="el" href="classfe_1_1RuntimeCast.html">fe::RuntimeCast</a>&lt; B &gt;::expect </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacefe_1_1term.html#aa1e2ea2aa40fc5132b2c7364ee4467d8">cite_string</a>&lt; Args... &gt;</td>          <td class="paramname"><span class="paramname"><em>fmt</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">Args &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>args</em></span>&#160;) const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><span class="tt">const</span> version. </p>
-
-<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00069">69</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
-
-<p class="reference">References <a class="el" href="cast_8h_source.html#l00058">expect()</a>.</p>
-
-</div>
-</div>
-<a id="a3a5b6b6c64212ac9ac33635730333bfa" name="a3a5b6b6c64212ac9ac33635730333bfa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3a5b6b6c64212ac9ac33635730333bfa">&#9670;&#160;</a></span>isa() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;class B&gt; </div>
 <div class="memtemplate">
 template&lt;class T&gt; </div>
 <table class="mlabels">
@@ -359,9 +269,9 @@ template&lt;class T&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">T * <a class="el" href="classfe_1_1RuntimeCast.html">fe::RuntimeCast</a>&lt; B &gt;::isa </td>
+          <td class="memname">auto fe::RuntimeCast::isa </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">this auto &amp;</td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -375,44 +285,7 @@ template&lt;class T&gt; </div>
 <p><span class="tt">dynamic_cast</span>. </p>
 <p>If <code class="param">T</code> isa <a class="el" href="conceptfe_1_1Nodeable.html">fe::Nodeable</a>, it will use <span class="tt">node()</span>, otherwise a <span class="tt">dynamic_cast</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00039">39</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="cast_8h_source.html#l00034">as()</a>, <a class="el" href="cast_8h_source.html#l00058">expect()</a>, and <a class="el" href="cast_8h_source.html#l00050">isa()</a>.</p>
-
-</div>
-</div>
-<a id="a40e2312e4ad37c67c4f495ccb34349ba" name="a40e2312e4ad37c67c4f495ccb34349ba"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a40e2312e4ad37c67c4f495ccb34349ba">&#9670;&#160;</a></span>isa() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;class B&gt; </div>
-<div class="memtemplate">
-template&lt;class T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const T * <a class="el" href="classfe_1_1RuntimeCast.html">fe::RuntimeCast</a>&lt; B &gt;::isa </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><span class="tt">const</span> version. </p>
-
-<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00050">50</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
-
-<p class="reference">References <a class="el" href="cast_8h_source.html#l00039">isa()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="cast_8h_source.html#l00043">43</a> of file <a class="el" href="cast_8h_source.html">cast.h</a>.</p>
 
 </div>
 </div>

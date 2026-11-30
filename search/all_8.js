@@ -23,7 +23,7 @@ var searchData=
   ['is_5fscalar_5fvalue_20',['is_scalar_value',['../namespacefe_1_1utf8.html#ad2faf4bb9f5b75fdac7d4dbb743541f5',1,'fe::utf8']]],
   ['is_5ftransparent_21',['is_transparent',['../structfe_1_1StrHash.html#a60ce37b83dafe883e98bd914d5a32dbb',1,'fe::StrHash']]],
   ['is_5fvalid234_22',['is_valid234',['../namespacefe_1_1utf8.html#a5541c302f6e3dac03bf537cb08daf301',1,'fe::utf8']]],
-  ['isa_23',['isa',['../classfe_1_1RuntimeCast.html#a3a5b6b6c64212ac9ac33635730333bfa',1,'fe::RuntimeCast::isa()'],['../classfe_1_1RuntimeCast.html#a40e2312e4ad37c67c4f495ccb34349ba',1,'fe::RuntimeCast::isa() const']]],
+  ['isa_23',['isa',['../classfe_1_1RuntimeCast.html#a334b0797676cb9134f482ffec29c1c0e',1,'fe::RuntimeCast']]],
   ['isalnum_24',['isalnum',['../namespacefe_1_1utf8.html#af7e32833d3aad548805f20e33d47bf98',1,'fe::utf8']]],
   ['isalpha_25',['isalpha',['../namespacefe_1_1utf8.html#a57c4f8f7a1865c0d3865c63a26dca8a0',1,'fe::utf8']]],
   ['isascii_26',['isascii',['../namespacefe_1_1utf8.html#a7d9ab2216b1cf544f6eab00dcff0d27c',1,'fe::utf8']]],
