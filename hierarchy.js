@@ -101,6 +101,7 @@ var hierarchy =
     [ "fe::Tab", "classfe_1_1Tab.html", null ],
     [ "fe::Parser&lt; Tok, Tag, K, S &gt;::Tracker", "classfe_1_1Parser_1_1Tracker.html", null ],
     [ "std::tuple_element&lt; I, fe::Span&lt; T, N &gt; &gt;", "namespacestd.html#structstd_1_1tuple__element_3_01I_00_01fe_1_1Span_3_01T_00_01N_01_4_01_4", null ],
+    [ "fe::UInt128", "classfe_1_1UInt128.html", null ],
     [ "fe::VectorQueue&lt; T, N &gt;", "classfe_1_1VectorQueue.html", null ],
     [ "fe::VLA&lt; Self &gt;", "classfe_1_1VLA.html", null ],
     [ "fe::Worklist&lt; Set, C &gt;", "classfe_1_1Worklist.html", null ],

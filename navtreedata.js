@@ -99,9 +99,10 @@ var NAVTREEINDEX =
 "classfe_1_1Join.html",
 "classfe_1_1Patricia.html#aa10daa1efb680ef363b39e871f237401",
 "classfe_1_1SrcMap.html#acfb223ff98a9a1289a29c729969c7693",
-"classfe_1_1XTrie.html#ae190a3bcab5c5c31dc3747474d6c7de0",
-"index.html#autotoc_md19",
-"structfe_1_1Driver.html#a09575ed3c928290f3d6e5866679bfba5"
+"classfe_1_1VectorQueue.html#ad1ba95fcfcbaa2980158876b5b920994",
+"functions_enum.html",
+"structfe_1_1Arena_1_1Allocator.html#a1ceb3c1e151546d105f7cf3eb53c8533",
+"structfe_1_1Sym_1_1String_1_1Equal.html#af9c0ac7f4270ed9cc631e9d74be7efbc"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

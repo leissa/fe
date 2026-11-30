@@ -1,6 +1,9 @@
 var searchData=
 [
-  ['worklist_0',['Worklist',['../classfe_1_1Worklist.html',1,'fe']]],
-  ['worklist_3c_20set_2c_20std_3a_3astack_3c_20detail_3a_3aworklistelem_3c_20set_20_3e_2c_20vector_3c_20detail_3a_3aworklistelem_3c_20set_20_3e_20_3e_20_3e_20_3e_1',['Worklist&lt; Set, std::stack&lt; detail::WorklistElem&lt; Set &gt;, Vector&lt; detail::WorklistElem&lt; Set &gt; &gt; &gt; &gt;',['../namespacefe.html#classfe_1_1Worklist',1,'fe']]],
-  ['worklist_3c_20set_2c_20vectorqueue_3c_20detail_3a_3aworklistelem_3c_20set_20_3e_20_3e_20_3e_2',['Worklist&lt; Set, VectorQueue&lt; detail::WorklistElem&lt; Set &gt; &gt; &gt;',['../namespacefe.html#classfe_1_1Worklist',1,'fe']]]
+  ['vector_0',['Vector',['../classfe_1_1Vector.html',1,'fe']]],
+  ['vector_3c_20fe_3a_3adbg_20_3e_1',['Vector&lt; fe::Dbg &gt;',['../classfe_1_1Vector.html',1,'fe']]],
+  ['vector_3c_20fe_3a_3aparser_3a_3aanchor_2c_208_20_3e_2',['Vector&lt; fe::Parser::Anchor, 8 &gt;',['../classfe_1_1Vector.html',1,'fe']]],
+  ['vector_3c_20t_2c_20default_5finlined_5fsize_3c_20t_20_3e_20_3e_3',['Vector&lt; T, Default_Inlined_Size&lt; T &gt; &gt;',['../classfe_1_1Vector.html',1,'fe']]],
+  ['vectorqueue_4',['VectorQueue',['../classfe_1_1VectorQueue.html',1,'fe']]],
+  ['vla_5',['VLA',['../classfe_1_1VLA.html',1,'fe']]]
 ];

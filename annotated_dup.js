@@ -54,6 +54,7 @@ var annotated_dup =
       [ "SymPool", "classfe_1_1SymPool.html", "classfe_1_1SymPool" ],
       [ "SymTab", "classfe_1_1SymTab.html", "classfe_1_1SymTab" ],
       [ "Tab", "classfe_1_1Tab.html", "classfe_1_1Tab" ],
+      [ "UInt128", "classfe_1_1UInt128.html", "classfe_1_1UInt128" ],
       [ "Vector", "classfe_1_1Vector.html", "classfe_1_1Vector" ],
       [ "VectorQueue", "classfe_1_1VectorQueue.html", "classfe_1_1VectorQueue" ],
       [ "VLA", "classfe_1_1VLA.html", "classfe_1_1VLA" ],
