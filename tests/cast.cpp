@@ -1,10 +1,13 @@
+#include <stdexcept>
+#include <type_traits>
+
 #include <doctest/doctest.h>
 #include <fe/cast.h>
 
 namespace {
 
 // dynamic_cast flavor: a plain polymorphic hierarchy.
-struct Poly : fe::RuntimeCast<Poly> {
+struct Poly : fe::RuntimeCast {
     virtual ~Poly() = default;
 };
 
@@ -14,7 +17,7 @@ struct PolyB : Poly {};
 // Nodeable flavor: dispatch on node() without RTTI.
 enum class Kind { A, B };
 
-struct Expr : fe::RuntimeCast<Expr> {
+struct Expr : fe::RuntimeCast {
     Expr(Kind kind)
         : kind_(kind) {}
 
@@ -67,5 +70,13 @@ TEST_CASE("RuntimeCast") {
         CHECK(ce->isa<ExprA>() == &a);
         CHECK(ce->isa<ExprB>() == nullptr);
         CHECK(ce->as<ExprA>() == &a);
+        static_assert(std::is_same_v<decltype(ce->as<ExprA>()), const ExprA*>);
+    }
+
+    SUBCASE("expect") {
+        ExprA a;
+        const Expr* e = &a;
+        CHECK(e->expect<ExprA>("an `ExprA`") == &a);
+        CHECK_THROWS_AS(e->expect<ExprB>("an `ExprB` in test {}", 1), std::logic_error);
     }
 }
