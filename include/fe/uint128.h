@@ -23,6 +23,8 @@ namespace fe {
 /// use it through fe::u128, which is the compiler's native type where there is one.
 /// Unlike a built-in integer, it only converts *explicitly* to a narrower type, so code that compiles against it
 /// spells out every truncation.
+/// Its alignment is only 8, so store a fe::u128 as a UInt128 where a native one's 16 is too much, e.g. in a fe::Vector,
+/// which caps it at `__STDCPP_DEFAULT_NEW_ALIGNMENT__` (8 on wasm32).
 class UInt128 {
 public:
     /// @name Construction & Conversion
@@ -47,6 +49,8 @@ public:
     explicit constexpr operator T() const noexcept {
         if constexpr (std::is_same_v<T, bool>)
             return (lo_ | hi_) != 0;
+        else if constexpr (sizeof(T) > sizeof(uint64_t))
+            return static_cast<T>(hi_) << 64 | lo_;
         else
             return static_cast<T>(lo_);
     }

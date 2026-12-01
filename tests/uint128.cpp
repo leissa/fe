@@ -68,6 +68,8 @@ TEST_CASE("UInt128 matches native") {
         auto s  = int(rng() % 128);
         auto na = conv(a), nb = conv(b);
 
+        CHECK(native(a) == na);
+        CHECK(UInt128(na) == a);
         CHECK(conv(a + b) == na + nb);
         CHECK(conv(a - b) == na - nb);
         CHECK(conv(a * b) == na * nb);
