@@ -226,9 +226,9 @@ Bitwise</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Portable unsigned 128-bit integer with wrap-around semantics. </p>
-<p>It provides the arithmetic, bitwise, shift, and comparison operators of a built-in unsigned integer; use it through <a class="el" href="namespacefe.html#a1424a7cfd0899cd65ae4acb44fe6886d" title="No native unsigned 128-bit integer available - or FE_NO_INT128 is defined to test the fallback: use f...">fe::u128</a>, which is the compiler's native type where there is one. Unlike a built-in integer, it only converts <em>explicitly</em> to a narrower type, so code that compiles against it spells out every truncation. </p>
+<p>It provides the arithmetic, bitwise, shift, and comparison operators of a built-in unsigned integer; use it through <a class="el" href="namespacefe.html#a1424a7cfd0899cd65ae4acb44fe6886d" title="No native unsigned 128-bit integer available - or FE_NO_INT128 is defined to test the fallback: use f...">fe::u128</a>, which is the compiler's native type where there is one. Unlike a built-in integer, it only converts <em>explicitly</em> to a narrower type, so code that compiles against it spells out every truncation. Its alignment is only 8, so store a <a class="el" href="namespacefe.html#a1424a7cfd0899cd65ae4acb44fe6886d" title="No native unsigned 128-bit integer available - or FE_NO_INT128 is defined to test the fallback: use f...">fe::u128</a> as a <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">UInt128</a> where a native one's 16 is too much, e.g. in a <a class="el" href="classfe_1_1Vector.html" title="This is a thin wrapper for ankerl::svector&lt;T, N, A&gt; which is a drop-in replacement for std::vector&lt;T,...">fe::Vector</a>, which caps it at <span class="tt">__STDCPP_DEFAULT_NEW_ALIGNMENT__</span> (8 on wasm32). </p>
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00026">26</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00028">28</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ae90d6942d907b0b22cdddd68c4b3a74f" name="ae90d6942d907b0b22cdddd68c4b3a74f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae90d6942d907b0b22cdddd68c4b3a74f">&#9670;&#160;</a></span>UInt128() <span class="overload">[1/3]</span></h2>
@@ -253,7 +253,7 @@ Bitwise</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="uint128_8h_source.html#l00074">operator%</a>, <a class="el" href="uint128_8h_source.html#l00111">operator%=()</a>, <a class="el" href="uint128_8h_source.html#l00081">operator&amp;</a>, <a class="el" href="uint128_8h_source.html#l00112">operator&amp;=()</a>, <a class="el" href="uint128_8h_source.html#l00068">operator*</a>, <a class="el" href="uint128_8h_source.html#l00109">operator*=()</a>, <a class="el" href="uint128_8h_source.html#l00076">operator+()</a>, <a class="el" href="uint128_8h_source.html#l00061">operator+</a>, <a class="el" href="uint128_8h_source.html#l00117">operator++()</a>, <a class="el" href="uint128_8h_source.html#l00119">operator++()</a>, <a class="el" href="uint128_8h_source.html#l00107">operator+=()</a>, <a class="el" href="uint128_8h_source.html#l00075">operator-()</a>, <a class="el" href="uint128_8h_source.html#l00065">operator-</a>, <a class="el" href="uint128_8h_source.html#l00118">operator--()</a>, <a class="el" href="uint128_8h_source.html#l00120">operator--()</a>, <a class="el" href="uint128_8h_source.html#l00108">operator-=()</a>, <a class="el" href="uint128_8h_source.html#l00073">operator/</a>, <a class="el" href="uint128_8h_source.html#l00110">operator/=()</a>, <a class="el" href="uint128_8h_source.html#l00088">operator&lt;&lt;</a>, <a class="el" href="uint128_8h_source.html#l00101">operator&lt;&lt;</a>, <a class="el" href="uint128_8h_source.html#l00115">operator&lt;&lt;=()</a>, <a class="el" href="uint128_8h_source.html#l00126">operator&lt;=&gt;</a>, <a class="el" href="#a452fc9ef41a874dedb6a36711a70c196">operator==</a>, <a class="el" href="uint128_8h_source.html#l00095">operator&gt;&gt;</a>, <a class="el" href="uint128_8h_source.html#l00102">operator&gt;&gt;</a>, <a class="el" href="uint128_8h_source.html#l00116">operator&gt;&gt;=()</a>, <a class="el" href="uint128_8h_source.html#l00083">operator^</a>, <a class="el" href="uint128_8h_source.html#l00114">operator^=()</a>, <a class="el" href="uint128_8h_source.html#l00082">operator|</a>, <a class="el" href="uint128_8h_source.html#l00113">operator|=()</a>, <a class="el" href="uint128_8h_source.html#l00084">operator~()</a>, and <a class="el" href="uint128_8h_source.html#l00033">UInt128()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="uint128_8h_source.html#l00078">operator%</a>, <a class="el" href="uint128_8h_source.html#l00115">operator%=()</a>, <a class="el" href="uint128_8h_source.html#l00085">operator&amp;</a>, <a class="el" href="uint128_8h_source.html#l00116">operator&amp;=()</a>, <a class="el" href="uint128_8h_source.html#l00072">operator*</a>, <a class="el" href="uint128_8h_source.html#l00113">operator*=()</a>, <a class="el" href="uint128_8h_source.html#l00080">operator+()</a>, <a class="el" href="uint128_8h_source.html#l00065">operator+</a>, <a class="el" href="uint128_8h_source.html#l00121">operator++()</a>, <a class="el" href="uint128_8h_source.html#l00123">operator++()</a>, <a class="el" href="uint128_8h_source.html#l00111">operator+=()</a>, <a class="el" href="uint128_8h_source.html#l00079">operator-()</a>, <a class="el" href="uint128_8h_source.html#l00069">operator-</a>, <a class="el" href="uint128_8h_source.html#l00122">operator--()</a>, <a class="el" href="uint128_8h_source.html#l00124">operator--()</a>, <a class="el" href="uint128_8h_source.html#l00112">operator-=()</a>, <a class="el" href="uint128_8h_source.html#l00077">operator/</a>, <a class="el" href="uint128_8h_source.html#l00114">operator/=()</a>, <a class="el" href="uint128_8h_source.html#l00092">operator&lt;&lt;</a>, <a class="el" href="uint128_8h_source.html#l00105">operator&lt;&lt;</a>, <a class="el" href="uint128_8h_source.html#l00119">operator&lt;&lt;=()</a>, <a class="el" href="uint128_8h_source.html#l00130">operator&lt;=&gt;</a>, <a class="el" href="#a452fc9ef41a874dedb6a36711a70c196">operator==</a>, <a class="el" href="uint128_8h_source.html#l00099">operator&gt;&gt;</a>, <a class="el" href="uint128_8h_source.html#l00106">operator&gt;&gt;</a>, <a class="el" href="uint128_8h_source.html#l00120">operator&gt;&gt;=()</a>, <a class="el" href="uint128_8h_source.html#l00087">operator^</a>, <a class="el" href="uint128_8h_source.html#l00118">operator^=()</a>, <a class="el" href="uint128_8h_source.html#l00086">operator|</a>, <a class="el" href="uint128_8h_source.html#l00117">operator|=()</a>, <a class="el" href="uint128_8h_source.html#l00088">operator~()</a>, and <a class="el" href="uint128_8h_source.html#l00035">UInt128()</a>.</p>
 
 </div>
 </div>
@@ -284,7 +284,7 @@ template&lt;std::integral T&gt; </div>
 
 <p>Like a built-in integer, a negative <code class="param">v</code> sign-extends. </p>
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00033">33</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00035">35</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -317,7 +317,7 @@ template&lt;std::floating_point T&gt; </div>
 
 <p>Truncates toward zero; <code class="param">v</code> must be within <span class="tt">[0, 2^128)</span>, as for a built-in integer. </p>
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00042">42</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00044">44</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 </div>
 </div>
@@ -347,7 +347,7 @@ template&lt;std::floating_point T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00054">54</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00058">58</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 </div>
 </div>
@@ -376,7 +376,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00047">47</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00049">49</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 </div>
 </div>
@@ -403,7 +403,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00085">85</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00089">89</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 </div>
 </div>
@@ -430,7 +430,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00111">111</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00115">115</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -459,7 +459,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00112">112</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00116">116</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -488,7 +488,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00109">109</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00113">113</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -517,7 +517,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00076">76</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00080">80</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -546,7 +546,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00117">117</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00121">121</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -575,7 +575,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00119">119</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00123">123</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -604,7 +604,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00107">107</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00111">111</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -633,7 +633,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00075">75</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00079">79</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -662,7 +662,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00118">118</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00122">122</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -691,7 +691,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00120">120</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00124">124</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -720,7 +720,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00108">108</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00112">112</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -749,7 +749,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00110">110</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00114">114</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -778,7 +778,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00115">115</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00119">119</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -807,7 +807,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00116">116</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00120">120</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -836,7 +836,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00114">114</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00118">118</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -865,7 +865,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00113">113</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00117">117</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -894,7 +894,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00084">84</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00088">88</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -928,7 +928,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00074">74</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00078">78</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -961,7 +961,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00081">81</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00085">85</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -994,7 +994,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00068">68</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00072">72</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -1027,7 +1027,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00061">61</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00065">65</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -1060,7 +1060,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00065">65</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00069">69</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -1093,7 +1093,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00073">73</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00077">77</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -1128,7 +1128,7 @@ template&lt;std::integral T&gt; </div>
 
 <p><code class="param">s</code> must be in <span class="tt">[0, 128)</span>, as for a built-in integer. </p>
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00088">88</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00092">92</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -1161,7 +1161,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00101">101</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00105">105</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -1194,7 +1194,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00126">126</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00130">130</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -1260,7 +1260,7 @@ template&lt;std::integral T&gt; </div>
 
 <p><code class="param">s</code> must be in <span class="tt">[0, 128)</span>, as for a built-in integer. </p>
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00095">95</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00099">99</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -1293,7 +1293,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00102">102</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00106">106</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -1326,7 +1326,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00083">83</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00087">87</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
@@ -1359,7 +1359,7 @@ template&lt;std::integral T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00082">82</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00086">86</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 <p class="reference">References <a class="el" href="#ae90d6942d907b0b22cdddd68c4b3a74f">UInt128()</a>.</p>
 
