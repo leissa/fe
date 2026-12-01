@@ -182,6 +182,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a78a03f3257e26716d847e7c0821cb457"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs <code class="param">cmd</code> via <a class="el" href="#a32dbb92355fcb6726986a2f850cfdbb9" title="Wraps std::system and makes the return value usable.">sys::system</a> and throws if it exits with a non-zero status.  <br /></td></tr>
 <tr class="memitem:a102d53e2f25459ccf55e83003c8d5d43" id="r_a102d53e2f25459ccf55e83003c8d5d43"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a102d53e2f25459ccf55e83003c8d5d43">run</a> (std::string cmd, std::string args={})</td></tr>
 <tr class="memdesc:a102d53e2f25459ccf55e83003c8d5d43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wraps <a class="el" href="#a32dbb92355fcb6726986a2f850cfdbb9" title="Wraps std::system and makes the return value usable.">sys::system</a> and puts <span class="tt">.exe</span> at the back (Windows) and <span class="tt">./</span> at the front (otherwise) of <code class="param">cmd</code>.  <br /></td></tr>
+<tr class="memitem:a91c3da750e427d6d5e3e9921f1ec2f50" id="r_a91c3da750e427d6d5e3e9921f1ec2f50"><td class="memItemLeft">std::optional&lt; std::array&lt; uint32_t, 4 &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a91c3da750e427d6d5e3e9921f1ec2f50">cpuid</a> (uint32_t leaf)</td></tr>
+<tr class="memdesc:a91c3da750e427d6d5e3e9921f1ec2f50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executes the x86 instruction <span class="tt"><a class="el" href="#a91c3da750e427d6d5e3e9921f1ec2f50" title="Executes the x86 instruction cpuid with leaf (eax) and subleaf 0 (ecx).">cpuid</a></span> with <code class="param">leaf</code> (<span class="tt">eax</span>) and subleaf 0 (<span class="tt">ecx</span>).  <br /></td></tr>
 <tr class="memitem:a2b5fd04fba1c95bb502ef87ab95e598b" id="r_a2b5fd04fba1c95bb502ef87ab95e598b"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a2b5fd04fba1c95bb502ef87ab95e598b">escape</a> (const std::filesystem::path &amp;path)</td></tr>
 <tr class="memdesc:a2b5fd04fba1c95bb502ef87ab95e598b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the <code class="param">path</code> as <span class="tt">std::string</span> and escapes all whitespaces with backslash.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -195,6 +197,30 @@ Variables</h2></td></tr>
 <tr class="memitem:a14535943f5d31e9b72e98e8896a3a553" id="r_a14535943f5d31e9b72e98e8896a3a553"><td class="memItemLeft">static constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#a14535943f5d31e9b72e98e8896a3a553">Path_Sep_Word</a> = &quot;Colon&quot;</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a91c3da750e427d6d5e3e9921f1ec2f50" name="a91c3da750e427d6d5e3e9921f1ec2f50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91c3da750e427d6d5e3e9921f1ec2f50">&#9670;&#160;</a></span>cpuid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; std::array&lt; uint32_t, 4 &gt; &gt; fe::sys::cpuid </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>leaf</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Executes the x86 instruction <span class="tt"><a class="el" href="#a91c3da750e427d6d5e3e9921f1ec2f50" title="Executes the x86 instruction cpuid with leaf (eax) and subleaf 0 (ecx).">cpuid</a></span> with <code class="param">leaf</code> (<span class="tt">eax</span>) and subleaf 0 (<span class="tt">ecx</span>). </p>
+<dl class="section return"><dt>Returns</dt><dd><span class="tt">eax</span>, <span class="tt">ebx</span>, <span class="tt">ecx</span>, and <span class="tt">edx</span>, or <span class="tt">std::nullopt</span> if the host is no x86-64. </dd></dl>
+
+<p class="reference">References <a class="el" href="#a91c3da750e427d6d5e3e9921f1ec2f50">cpuid()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a91c3da750e427d6d5e3e9921f1ec2f50">cpuid()</a>.</p>
+
+</div>
+</div>
 <a id="a2b5fd04fba1c95bb502ef87ab95e598b" name="a2b5fd04fba1c95bb502ef87ab95e598b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2b5fd04fba1c95bb502ef87ab95e598b">&#9670;&#160;</a></span>escape()</h2>
 
@@ -408,7 +434,7 @@ Variables</h2></td></tr>
 
 <p>Separates the entries of a <span class="tt">PATH</span>-like environment variable on this platform; Windows needs <span class="tt">;</span>, Unix <span class="tt">:</span>. </p>
 
-<p class="definition">Definition at line <a class="el" href="sys_8h_source.html#l00020">20</a> of file <a class="el" href="sys_8h_source.html">sys.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sys_8h_source.html#l00023">23</a> of file <a class="el" href="sys_8h_source.html">sys.h</a>.</p>
 
 </div>
 </div>
@@ -432,7 +458,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sys_8h_source.html#l00022">22</a> of file <a class="el" href="sys_8h_source.html">sys.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sys_8h_source.html#l00025">25</a> of file <a class="el" href="sys_8h_source.html">sys.h</a>.</p>
 
 </div>
 </div>
@@ -456,7 +482,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="sys_8h_source.html#l00021">21</a> of file <a class="el" href="sys_8h_source.html">sys.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sys_8h_source.html#l00024">24</a> of file <a class="el" href="sys_8h_source.html">sys.h</a>.</p>
 
 </div>
 </div>
@@ -482,7 +508,7 @@ Variables</h2></td></tr>
 
 <p>Name of the command that locates an executable on this platform. </p>
 
-<p class="definition">Definition at line <a class="el" href="sys_8h_source.html#l00018">18</a> of file <a class="el" href="sys_8h_source.html">sys.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="sys_8h_source.html#l00021">21</a> of file <a class="el" href="sys_8h_source.html">sys.h</a>.</p>
 
 </div>
 </div>

@@ -161,7 +161,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('sys_8h.html','
   <div class="headertitle"><div class="title">sys.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;filesystem&gt;</code><br />
+<div class="textblock"><code>#include &lt;cstdint&gt;</code><br />
+<code>#include &lt;array&gt;</code><br />
+<code>#include &lt;filesystem&gt;</code><br />
 <code>#include &lt;optional&gt;</code><br />
 <code>#include &lt;stdexcept&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
@@ -169,7 +171,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('sys_8h.html','
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for sys.h:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="sys_8h__incl.svg" width="511" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="sys_8h__incl.svg" width="100%" height="386"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div>
 <p><a href="sys_8h_source.html">Go to the source code of this file.</a></p>
@@ -200,6 +202,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a78a03f3257e26716d847e7c0821cb457"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs <code class="param">cmd</code> via <a class="el" href="namespacefe_1_1sys.html#a32dbb92355fcb6726986a2f850cfdbb9" title="Wraps std::system and makes the return value usable.">sys::system</a> and throws if it exits with a non-zero status.  <br /></td></tr>
 <tr class="memitem:a102d53e2f25459ccf55e83003c8d5d43" id="r_a102d53e2f25459ccf55e83003c8d5d43"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespacefe_1_1sys.html#a102d53e2f25459ccf55e83003c8d5d43">fe::sys::run</a> (std::string cmd, std::string args={})</td></tr>
 <tr class="memdesc:a102d53e2f25459ccf55e83003c8d5d43"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wraps <a class="el" href="namespacefe_1_1sys.html#a32dbb92355fcb6726986a2f850cfdbb9" title="Wraps std::system and makes the return value usable.">sys::system</a> and puts <span class="tt">.exe</span> at the back (Windows) and <span class="tt">./</span> at the front (otherwise) of <code class="param">cmd</code>.  <br /></td></tr>
+<tr class="memitem:a91c3da750e427d6d5e3e9921f1ec2f50" id="r_a91c3da750e427d6d5e3e9921f1ec2f50"><td class="memItemLeft">std::optional&lt; std::array&lt; uint32_t, 4 &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespacefe_1_1sys.html#a91c3da750e427d6d5e3e9921f1ec2f50">fe::sys::cpuid</a> (uint32_t leaf)</td></tr>
+<tr class="memdesc:a91c3da750e427d6d5e3e9921f1ec2f50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executes the x86 instruction <span class="tt"><a class="el" href="namespacefe_1_1sys.html#a91c3da750e427d6d5e3e9921f1ec2f50" title="Executes the x86 instruction cpuid with leaf (eax) and subleaf 0 (ecx).">cpuid</a></span> with <code class="param">leaf</code> (<span class="tt">eax</span>) and subleaf 0 (<span class="tt">ecx</span>).  <br /></td></tr>
 <tr class="memitem:a2b5fd04fba1c95bb502ef87ab95e598b" id="r_a2b5fd04fba1c95bb502ef87ab95e598b"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespacefe_1_1sys.html#a2b5fd04fba1c95bb502ef87ab95e598b">fe::sys::escape</a> (const std::filesystem::path &amp;path)</td></tr>
 <tr class="memdesc:a2b5fd04fba1c95bb502ef87ab95e598b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the <code class="param">path</code> as <span class="tt">std::string</span> and escapes all whitespaces with backslash.  <br /></td></tr>
 </table><table class="memberdecls">

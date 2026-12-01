@@ -1,6 +1,7 @@
 var namespacefe_1_1sys =
 [
     [ "CmdNotFound", "classfe_1_1sys_1_1CmdNotFound.html", "classfe_1_1sys_1_1CmdNotFound" ],
+    [ "cpuid", "namespacefe_1_1sys.html#a91c3da750e427d6d5e3e9921f1ec2f50", null ],
     [ "escape", "namespacefe_1_1sys.html#a2b5fd04fba1c95bb502ef87ab95e598b", null ],
     [ "exec", "namespacefe_1_1sys.html#ae3e1e6c6e12f32f87cfed0a319f06bb9", null ],
     [ "find_cmd", "namespacefe_1_1sys.html#a16f6555d46bc26959287262fd1dbb197", null ],
