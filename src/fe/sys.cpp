@@ -18,6 +18,14 @@
 #    include <sys/wait.h>
 #endif
 
+#if defined(__x86_64__) || defined(_M_X64)
+#    ifdef _MSC_VER
+#        include <intrin.h>
+#    else
+#        include <cpuid.h>
+#    endif
+#endif
+
 using namespace std::string_literals;
 
 namespace fs = std::filesystem;
@@ -109,6 +117,20 @@ std::string escape(const fs::path& path) {
         str += c;
     }
     return str;
+}
+
+std::optional<std::array<uint32_t, 4>> cpuid([[maybe_unused]] uint32_t leaf) {
+#if defined(__x86_64__) || defined(_M_X64)
+    auto r = std::array<uint32_t, 4>{};
+#    ifdef _MSC_VER
+    __cpuidex(reinterpret_cast<int*>(r.data()), int(leaf), 0);
+#    else
+    __cpuid_count(leaf, 0, r[0], r[1], r[2], r[3]);
+#    endif
+    return r;
+#else
+    return {};
+#endif
 }
 
 } // namespace fe::sys

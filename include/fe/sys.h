@@ -1,5 +1,8 @@
 #pragma once
 
+#include <cstdint>
+
+#include <array>
 #include <filesystem>
 #include <optional>
 #include <stdexcept>
@@ -52,6 +55,10 @@ void require_run(const std::string& cmd);
 
 /// Wraps sys::system and puts `.exe` at the back (Windows) and `./` at the front (otherwise) of @p cmd.
 int run(std::string cmd, std::string args = {});
+
+/// Executes the x86 instruction `cpuid` with @p leaf (`eax`) and subleaf 0 (`ecx`).
+/// @returns `eax`, `ebx`, `ecx`, and `edx`, or `std::nullopt` if the host is no x86-64.
+std::optional<std::array<uint32_t, 4>> cpuid(uint32_t leaf);
 
 /// Returns the @p path as `std::string` and escapes all whitespaces with backslash.
 std::string escape(const std::filesystem::path& path);
