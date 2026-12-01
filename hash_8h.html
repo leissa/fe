@@ -167,10 +167,11 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('hash_8h.html',
 <code>#include &lt;string&gt;</code><br />
 <code>#include &lt;string_view&gt;</code><br />
 <code>#include &lt;ankerl/unordered_dense.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="uint128_8h_source.html">fe/uint128.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for hash.h:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="hash_8h__incl.svg" width="100%" height="386"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="hash_8h__incl.svg" width="100%" height="442"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
@@ -200,9 +201,12 @@ Typedefs</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:abf157d266c33cbe9981f19021fbf6264" id="r_abf157d266c33cbe9981f19021fbf6264"><td class="memTemplParams" colspan="2">template&lt;std::integral T&gt; </td></tr>
-<tr class="memitem:abf157d266c33cbe9981f19021fbf6264 template"><td class="memItemLeft">constexpr size_t&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#abf157d266c33cbe9981f19021fbf6264">fe::hash_combine</a> (size_t seed, T v) noexcept</td></tr>
-<tr class="memdesc:abf157d266c33cbe9981f19021fbf6264"><td class="mdescLeft">&#160;</td><td class="mdescRight">Folds <code class="param">v</code> into <code class="param">seed</code> like <span class="tt">ankerl::unordered_dense</span> hashes a tuple: one 128-bit multiply, halves xored.  <br /></td></tr>
+<tr class="memitem:ae253154ac87002fad0b14b91041768bd" id="r_ae253154ac87002fad0b14b91041768bd"><td class="memTemplParams" colspan="2">template&lt;std::integral T&gt; <br />
+requires (sizeof(T) &lt;= sizeof(uint64_t))</td></tr>
+<tr class="memitem:ae253154ac87002fad0b14b91041768bd template"><td class="memItemLeft">constexpr size_t&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#ae253154ac87002fad0b14b91041768bd">fe::hash_combine</a> (size_t seed, T v) noexcept</td></tr>
+<tr class="memdesc:ae253154ac87002fad0b14b91041768bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Folds <code class="param">v</code> into <code class="param">seed</code> like <span class="tt">ankerl::unordered_dense</span> hashes a tuple: one 128-bit multiply, halves xored.  <br /></td></tr>
+<tr class="memitem:ac98d61592ec10ca0e4bb6864286b4bf4" id="r_ac98d61592ec10ca0e4bb6864286b4bf4"><td class="memItemLeft">constexpr size_t&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#ac98d61592ec10ca0e4bb6864286b4bf4">fe::hash_combine</a> (size_t seed, <a class="el" href="namespacefe.html#a1424a7cfd0899cd65ae4acb44fe6886d">u128</a> v) noexcept</td></tr>
+<tr class="memdesc:ac98d61592ec10ca0e4bb6864286b4bf4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Folds both halves of <code class="param">v</code> into <code class="param">seed</code>.  <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

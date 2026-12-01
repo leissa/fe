@@ -2,7 +2,10 @@ var classfe_1_1UInt128 =
 [
     [ "UInt128", "classfe_1_1UInt128.html#ae90d6942d907b0b22cdddd68c4b3a74f", null ],
     [ "UInt128", "classfe_1_1UInt128.html#a5c920206a5c4b95b950a00e6dcd2b2e4", null ],
+    [ "UInt128", "classfe_1_1UInt128.html#a5c920206a5c4b95b950a00e6dcd2b2e4", null ],
     [ "operator T", "classfe_1_1UInt128.html#af119ebc0fe610e692113436ac6a23cfe", null ],
+    [ "operator T", "classfe_1_1UInt128.html#af119ebc0fe610e692113436ac6a23cfe", null ],
+    [ "operator!", "classfe_1_1UInt128.html#a74812dd1fd081adc8f9e2827323e9344", null ],
     [ "operator%=", "classfe_1_1UInt128.html#a2ebad5224c2e9ad96d0390dc165d0739", null ],
     [ "operator&=", "classfe_1_1UInt128.html#a825b821213d7f9f590619b0a4c5da1fa", null ],
     [ "operator*=", "classfe_1_1UInt128.html#a5bf80c7dd129e1bacd5302e59b6f5028", null ],
@@ -27,9 +30,11 @@ var classfe_1_1UInt128 =
     [ "operator-", "classfe_1_1UInt128.html#a1aa6119e543af127915fd6a122ffafd8", null ],
     [ "operator/", "classfe_1_1UInt128.html#aba0798e43e2ea5ef8985828ea47c6c54", null ],
     [ "operator<<", "classfe_1_1UInt128.html#aa4052afa4bcd8bf19f16c3175acbe555", null ],
+    [ "operator<<", "classfe_1_1UInt128.html#a520070eb389ad9eaeb8125bfae6db50b", null ],
     [ "operator<=>", "classfe_1_1UInt128.html#aee7e43db4e12d5a13e0bcca9801da936", null ],
     [ "operator==", "classfe_1_1UInt128.html#a452fc9ef41a874dedb6a36711a70c196", null ],
     [ "operator>>", "classfe_1_1UInt128.html#adb87d12231fdb081cdd6e2943df29280", null ],
+    [ "operator>>", "classfe_1_1UInt128.html#affc202698c0b4275d659c7a7f29cbbc6", null ],
     [ "operator^", "classfe_1_1UInt128.html#a4d943d082d4c46e917ac5b05eb6ef356", null ],
     [ "operator|", "classfe_1_1UInt128.html#aea7f3e746349a460062c7840c5128ccd", null ]
 ];

@@ -10,6 +10,7 @@ var concepts =
       [ "Queuelike", "conceptfe_1_1Queuelike.html", null ],
       [ "Stacklike", "conceptfe_1_1Stacklike.html", null ],
       [ "Token", "conceptfe_1_1Token.html", null ],
+      [ "Unsigned128", "conceptfe_1_1Unsigned128.html", null ],
       [ "Vectorlike", "conceptfe_1_1Vectorlike.html", null ],
       [ "VLAed", "conceptfe_1_1VLAed.html", null ]
     ] ]

@@ -38,10 +38,12 @@ var searchData=
   ['core_35',['Core',['../index.html#autotoc_md7',1,'']]],
   ['count_36',['count',['../classfe_1_1Bitset.html#a82c015828d552d0bf00bd183afae5c2c',1,'fe::Bitset::count()'],['../classfe_1_1Profiler.html#a837594026adc894f2c372d43ed1f87ee',1,'fe::Profiler::count()']]],
   ['counters_37',['counters',['../structfe_1_1Profiler_1_1Span.html#ae38d2220037b222bb0100760c13cf594',1,'fe::Profiler::Span']]],
-  ['crbegin_38',['crbegin',['../classfe_1_1Sym.html#a5d5f386e69be60f34a1f34b1c04d5416',1,'fe::Sym']]],
-  ['create_39',['create',['../classfe_1_1Patricia.html#a788d3ec52ced84c4b512079a5e101c17',1,'fe::Patricia::create(R &amp;&amp;r)'],['../classfe_1_1Patricia.html#a6907bcd68afb7772b70ba594249536cc',1,'fe::Patricia::create(std::initializer_list&lt; D * &gt; list)'],['../classfe_1_1XTrie.html#aa59dad3fa3aa722992c41455c7071225',1,'fe::XTrie::create(I begin, I end)'],['../classfe_1_1XTrie.html#a0bf2538c9b576143ac5ba9fba335547d',1,'fe::XTrie::create(R &amp;&amp;r)'],['../classfe_1_1XTrie.html#a82786f4cecf5148fce3df53766eaf959',1,'fe::XTrie::create(std::initializer_list&lt; D * &gt; list)']]],
-  ['crend_40',['crend',['../classfe_1_1Sym.html#a8644db50ad05ef62b82cc05f1688bc80',1,'fe::Sym']]],
-  ['curr_5f_41',['curr_',['../classfe_1_1Parser.html#a69e76d15919fd71e0ee0f1e491c974f8',1,'fe::Parser']]],
-  ['cursor_5f_42',['cursor_',['../classfe_1_1Lexer.html#a31d973f31b3c1f2e83dd92b642130ade',1,'fe::Lexer']]],
-  ['cyan_43',['Cyan',['../namespacefe_1_1term.html#a316a3298d89062fe9e7dbb1581c75148a023c239d2f2538f140a20e72c7b73f20',1,'fe::term']]]
+  ['countl_5fzero_38',['countl_zero',['../namespacefe.html#aa4c14a2dc443bf0df5da642014d89008',1,'fe']]],
+  ['countr_5fzero_39',['countr_zero',['../namespacefe.html#a731ac5282e881bf7c83161ca0aa5cd7c',1,'fe']]],
+  ['crbegin_40',['crbegin',['../classfe_1_1Sym.html#a5d5f386e69be60f34a1f34b1c04d5416',1,'fe::Sym']]],
+  ['create_41',['create',['../classfe_1_1Patricia.html#a788d3ec52ced84c4b512079a5e101c17',1,'fe::Patricia::create(R &amp;&amp;r)'],['../classfe_1_1Patricia.html#a6907bcd68afb7772b70ba594249536cc',1,'fe::Patricia::create(std::initializer_list&lt; D * &gt; list)'],['../classfe_1_1XTrie.html#aa59dad3fa3aa722992c41455c7071225',1,'fe::XTrie::create(I begin, I end)'],['../classfe_1_1XTrie.html#a0bf2538c9b576143ac5ba9fba335547d',1,'fe::XTrie::create(R &amp;&amp;r)'],['../classfe_1_1XTrie.html#a82786f4cecf5148fce3df53766eaf959',1,'fe::XTrie::create(std::initializer_list&lt; D * &gt; list)']]],
+  ['crend_42',['crend',['../classfe_1_1Sym.html#a8644db50ad05ef62b82cc05f1688bc80',1,'fe::Sym']]],
+  ['curr_5f_43',['curr_',['../classfe_1_1Parser.html#a69e76d15919fd71e0ee0f1e491c974f8',1,'fe::Parser']]],
+  ['cursor_5f_44',['cursor_',['../classfe_1_1Lexer.html#a31d973f31b3c1f2e83dd92b642130ade',1,'fe::Lexer']]],
+  ['cyan_45',['Cyan',['../namespacefe_1_1term.html#a316a3298d89062fe9e7dbb1581c75148a023c239d2f2538f140a20e72c7b73f20',1,'fe::term']]]
 ];

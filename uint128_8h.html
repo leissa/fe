@@ -156,21 +156,35 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('uint128_8h.htm
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#namespaces">Namespaces</a> &#124;
-<a href="#typedef-members">Typedefs</a>  </div>
+<a href="#concepts">Concepts</a> &#124;
+<a href="#typedef-members">Typedefs</a> &#124;
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">uint128.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;cassert&gt;</code><br />
+<code>#include &lt;charconv&gt;</code><br />
 <code>#include &lt;compare&gt;</code><br />
 <code>#include &lt;concepts&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;bit&gt;</code><br />
+<code>#include &lt;format&gt;</code><br />
+<code>#include &lt;limits&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &lt;string_view&gt;</code><br />
+<code>#include &lt;system_error&gt;</code><br />
 <code>#include &lt;type_traits&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for uint128.h:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="uint128_8h__incl.svg" width="636" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="uint128_8h__incl.svg" width="100%" height="386"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+This graph shows which files directly or indirectly include this file:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="uint128_8h__dep__incl.svg" width="612" height="568"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="uint128_8h_source.html">Go to the source code of this file.</a></p>
@@ -183,11 +197,48 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:fe" id="r_fe"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html">fe</a></td></tr>
+<tr class="memitem:fe_3A_3Aliterals" id="r_fe_3A_3Aliterals"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefe_1_1literals.html">fe::literals</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-concepts" class="groupheader"><a id="concepts" name="concepts"></a>
+Concepts</h2></td></tr>
+<tr class="memitem:fe_3A_3AUnsigned128" id="r_fe_3A_3AUnsigned128"><td class="memItemLeft">concept &#160;</td><td class="memItemRight"><a class="el" href="conceptfe_1_1Unsigned128.html">fe::Unsigned128</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Either <a class="el" href="namespacefe.html#a1424a7cfd0899cd65ae4acb44fe6886d" title="No native unsigned 128-bit integer available - or FE_NO_INT128 is defined to test the fallback: use f...">fe::u128</a> or <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">fe::UInt128</a> - which differ only where the compiler has a native 128-bit integer. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:a1424a7cfd0899cd65ae4acb44fe6886d" id="r_a1424a7cfd0899cd65ae4acb44fe6886d"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#a1424a7cfd0899cd65ae4acb44fe6886d">fe::u128</a> = <a class="el" href="classfe_1_1UInt128.html">UInt128</a></td></tr>
-<tr class="memdesc:a1424a7cfd0899cd65ae4acb44fe6886d"><td class="mdescLeft">&#160;</td><td class="mdescRight">No native unsigned 128-bit integer available: fall back to <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">fe::UInt128</a>.  <br /></td></tr>
+<tr class="memdesc:a1424a7cfd0899cd65ae4acb44fe6886d"><td class="mdescLeft">&#160;</td><td class="mdescRight">No native unsigned 128-bit integer available - or <span class="tt">FE_NO_INT128</span> is defined to test the fallback: use <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">fe::UInt128</a> instead.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Functions</h2></td></tr>
+<tr class="memitem:a089e6d85d790e30f4a21e80dc3aafadf" id="r_a089e6d85d790e30f4a21e80dc3aafadf"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:a089e6d85d790e30f4a21e80dc3aafadf template"><td class="memItemLeft">constexpr std::to_chars_result&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#a089e6d85d790e30f4a21e80dc3aafadf">fe::to_chars</a> (char *first, char *last, T x, int base=10) noexcept</td></tr>
+<tr class="memdesc:a089e6d85d790e30f4a21e80dc3aafadf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Like <span class="tt">std::to_chars</span> for an unsigned integer; <code class="param">base</code> must be in <span class="tt">[2, 36]</span>.  <br /></td></tr>
+<tr class="memitem:a6910d851434338e71c08c06741320cf1" id="r_a6910d851434338e71c08c06741320cf1"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:a6910d851434338e71c08c06741320cf1 template"><td class="memItemLeft">constexpr std::from_chars_result&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#a6910d851434338e71c08c06741320cf1">fe::from_chars</a> (const char *first, const char *last, T &amp;value, int base=10) noexcept</td></tr>
+<tr class="memdesc:a6910d851434338e71c08c06741320cf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Like <span class="tt">std::from_chars</span> for an unsigned integer: no sign, no base prefix; <code class="param">base</code> must be in <span class="tt">[2, 36]</span>.  <br /></td></tr>
+<tr class="memitem:a1255f34ccfcb6d0c8403a923c31cdd7c" id="r_a1255f34ccfcb6d0c8403a923c31cdd7c"><td class="memTemplParams" colspan="2">template&lt;char... Cs&gt; </td></tr>
+<tr class="memitem:a1255f34ccfcb6d0c8403a923c31cdd7c template"><td class="memItemLeft">consteval <a class="el" href="namespacefe.html#a1424a7cfd0899cd65ae4acb44fe6886d">u128</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacefe_1_1literals.html#a1255f34ccfcb6d0c8403a923c31cdd7c">fe::literals::operator&quot;&quot;_u128</a> ()</td></tr>
+<tr class="memdesc:a1255f34ccfcb6d0c8403a923c31cdd7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">A <a class="el" href="namespacefe.html#a1424a7cfd0899cd65ae4acb44fe6886d" title="No native unsigned 128-bit integer available - or FE_NO_INT128 is defined to test the fallback: use f...">fe::u128</a> literal such as <span class="tt">0xffff'ffff'ffff'ffff'ffff_u128</span>, which no built-in literal can spell.  <br /></td></tr>
+<tr id="func-members-0" class="groupHeader"><td colspan="2"><div class="groupHeader">u128 Helpers</div></td></tr>
+<tr><td colspan="2" class="ititle"><div class="groupText"><p>These work alike for a native <a class="el" href="namespacefe.html#a1424a7cfd0899cd65ae4acb44fe6886d" title="No native unsigned 128-bit integer available - or FE_NO_INT128 is defined to test the fallback: use f...">fe::u128</a> and for <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">fe::UInt128</a>.</p>
+<dl class="section note"><dt>Note</dt><dd>Neither has an <span class="tt">operator&lt;&lt;</span> for <span class="tt">std::ostream</span>, nor a useful <span class="tt">std::hash</span>: use <span class="tt">std::format</span> and <a class="el" href="hash_8h.html">fe/hash.h</a>. </dd></dl>
+</div></td></tr>
+<tr class="memitem:a4398b5c8ea7b9de1d9a9ef219115866f" id="r_a4398b5c8ea7b9de1d9a9ef219115866f"><td class="memItemLeft">constexpr <a class="el" href="namespacefe.html#a1424a7cfd0899cd65ae4acb44fe6886d">u128</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#a4398b5c8ea7b9de1d9a9ef219115866f">fe::make_u128</a> (uint64_t hi, uint64_t lo) noexcept</td></tr>
+<tr class="memdesc:a4398b5c8ea7b9de1d9a9ef219115866f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Yields <span class="tt">hi * 2^64 + lo</span>.  <br /></td></tr>
+<tr id="func-members-1" class="groupHeader"><td colspan="2"><div class="groupHeader">Bit Manipulation</div></td></tr>
+<tr><td colspan="2" class="ititle"><div class="groupText"><p>The counterparts of <span class="tt">&lt;bit&gt;</span>. </p>
+</div></td></tr>
+<tr class="memitem:aa4c14a2dc443bf0df5da642014d89008" id="r_aa4c14a2dc443bf0df5da642014d89008"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:aa4c14a2dc443bf0df5da642014d89008 template"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#aa4c14a2dc443bf0df5da642014d89008">fe::countl_zero</a> (T x) noexcept</td></tr>
+<tr class="memitem:a731ac5282e881bf7c83161ca0aa5cd7c" id="r_a731ac5282e881bf7c83161ca0aa5cd7c"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:a731ac5282e881bf7c83161ca0aa5cd7c template"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#a731ac5282e881bf7c83161ca0aa5cd7c">fe::countr_zero</a> (T x) noexcept</td></tr>
+<tr class="memitem:ae33fb7537a6732d548ed141aa9695bcb" id="r_ae33fb7537a6732d548ed141aa9695bcb"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:ae33fb7537a6732d548ed141aa9695bcb template"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#ae33fb7537a6732d548ed141aa9695bcb">fe::popcount</a> (T x) noexcept</td></tr>
+<tr class="memitem:a6be6d7ceb0e7f7a732d51a4d49cccecd" id="r_a6be6d7ceb0e7f7a732d51a4d49cccecd"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:a6be6d7ceb0e7f7a732d51a4d49cccecd template"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#a6be6d7ceb0e7f7a732d51a4d49cccecd">fe::bit_width</a> (T x) noexcept</td></tr>
+<tr class="memitem:a9dd7fc33fe0931e8e018f72ab8cec3e1" id="r_a9dd7fc33fe0931e8e018f72ab8cec3e1"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:a9dd7fc33fe0931e8e018f72ab8cec3e1 template"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="namespacefe.html#a9dd7fc33fe0931e8e018f72ab8cec3e1">fe::has_single_bit</a> (T x) noexcept</td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

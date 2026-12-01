@@ -12,7 +12,7 @@ var indexSectionsWithContent =
   9: "abdopsx",
   10: "a",
   11: "abcdfghilmnpqrstwy⚖✨💡💬📚🔨🚀🛠🤝🧭",
-  12: "bdflnqstv"
+  12: "bdflnqstuv"
 };
 
 var indexSectionNames =

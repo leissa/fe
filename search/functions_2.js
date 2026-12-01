@@ -20,7 +20,9 @@ var searchData=
   ['contains_5fright_17',['contains_right',['../classfe_1_1BiMap.html#a1e6aaa2ccc86c4b63cbc955324bb4ad9',1,'fe::BiMap::contains_right()'],['../classfe_1_1BiNodeMap.html#a36407d7763af602c5aa72d32071eab6d',1,'fe::BiNodeMap::contains_right()']]],
   ['copy_18',['copy',['../classfe_1_1Arena.html#a39b4b9c0063f25922fcf9e7d2935e0d2',1,'fe::Arena']]],
   ['count_19',['count',['../classfe_1_1Bitset.html#a82c015828d552d0bf00bd183afae5c2c',1,'fe::Bitset::count()'],['../classfe_1_1Profiler.html#a837594026adc894f2c372d43ed1f87ee',1,'fe::Profiler::count()']]],
-  ['crbegin_20',['crbegin',['../classfe_1_1Sym.html#a5d5f386e69be60f34a1f34b1c04d5416',1,'fe::Sym']]],
-  ['create_21',['create',['../classfe_1_1Patricia.html#a788d3ec52ced84c4b512079a5e101c17',1,'fe::Patricia::create(R &amp;&amp;r)'],['../classfe_1_1Patricia.html#a6907bcd68afb7772b70ba594249536cc',1,'fe::Patricia::create(std::initializer_list&lt; D * &gt; list)'],['../classfe_1_1XTrie.html#aa59dad3fa3aa722992c41455c7071225',1,'fe::XTrie::create(I begin, I end)'],['../classfe_1_1XTrie.html#a0bf2538c9b576143ac5ba9fba335547d',1,'fe::XTrie::create(R &amp;&amp;r)'],['../classfe_1_1XTrie.html#a82786f4cecf5148fce3df53766eaf959',1,'fe::XTrie::create(std::initializer_list&lt; D * &gt; list)']]],
-  ['crend_22',['crend',['../classfe_1_1Sym.html#a8644db50ad05ef62b82cc05f1688bc80',1,'fe::Sym']]]
+  ['countl_5fzero_20',['countl_zero',['../namespacefe.html#aa4c14a2dc443bf0df5da642014d89008',1,'fe']]],
+  ['countr_5fzero_21',['countr_zero',['../namespacefe.html#a731ac5282e881bf7c83161ca0aa5cd7c',1,'fe']]],
+  ['crbegin_22',['crbegin',['../classfe_1_1Sym.html#a5d5f386e69be60f34a1f34b1c04d5416',1,'fe::Sym']]],
+  ['create_23',['create',['../classfe_1_1Patricia.html#a788d3ec52ced84c4b512079a5e101c17',1,'fe::Patricia::create(R &amp;&amp;r)'],['../classfe_1_1Patricia.html#a6907bcd68afb7772b70ba594249536cc',1,'fe::Patricia::create(std::initializer_list&lt; D * &gt; list)'],['../classfe_1_1XTrie.html#aa59dad3fa3aa722992c41455c7071225',1,'fe::XTrie::create(I begin, I end)'],['../classfe_1_1XTrie.html#a0bf2538c9b576143ac5ba9fba335547d',1,'fe::XTrie::create(R &amp;&amp;r)'],['../classfe_1_1XTrie.html#a82786f4cecf5148fce3df53766eaf959',1,'fe::XTrie::create(std::initializer_list&lt; D * &gt; list)']]],
+  ['crend_24',['crend',['../classfe_1_1Sym.html#a8644db50ad05ef62b82cc05f1688bc80',1,'fe::Sym']]]
 ];

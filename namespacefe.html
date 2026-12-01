@@ -168,6 +168,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacefe.ht
 Namespaces</h2></td></tr>
 <tr class="memitem:dl" id="r_dl"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefe_1_1dl.html">dl</a></td></tr>
 <tr class="memitem:lct" id="r_lct"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefe_1_1lct.html">lct</a></td></tr>
+<tr class="memitem:literals" id="r_literals"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefe_1_1literals.html">literals</a></td></tr>
 <tr class="memitem:sys" id="r_sys"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefe_1_1sys.html">sys</a></td></tr>
 <tr class="memitem:term" id="r_term"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacefe_1_1term.html">term</a></td></tr>
 <tr class="memdesc:namespacefe_1_1term"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lightweight stream-based terminal colors for diagnostics and CLI output. <br /></td></tr>
@@ -285,6 +286,8 @@ Concepts</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Something which behaves like <span class="tt">std::stack</span> or <span class="tt">std::priority_queue</span>. <br /></td></tr>
 <tr class="memitem:Token" id="r_Token"><td class="memItemLeft">concept &#160;</td><td class="memItemRight"><a class="el" href="conceptfe_1_1Token.html">Token</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What <a class="el" href="classfe_1_1Parser.html" title="The blueprint for a recursive descent/ ascent parser using a K lookahead of Tokens.">fe::Parser</a> needs of its Token type: a Tag and a Loc, copied in and out of the lookahead by value. <br /></td></tr>
+<tr class="memitem:Unsigned128" id="r_Unsigned128"><td class="memItemLeft">concept &#160;</td><td class="memItemRight"><a class="el" href="conceptfe_1_1Unsigned128.html">Unsigned128</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Either <a class="el" href="#a1424a7cfd0899cd65ae4acb44fe6886d" title="No native unsigned 128-bit integer available - or FE_NO_INT128 is defined to test the fallback: use f...">fe::u128</a> or <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">fe::UInt128</a> - which differ only where the compiler has a native 128-bit integer. <br /></td></tr>
 <tr class="memitem:Vectorlike" id="r_Vectorlike"><td class="memItemLeft">concept &#160;</td><td class="memItemRight"><a class="el" href="conceptfe_1_1Vectorlike.html">Vectorlike</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Something which behaves like <span class="tt">std::vector</span> or <span class="tt">std::array</span>. <br /></td></tr>
 <tr class="memitem:VLAed" id="r_VLAed"><td class="memItemLeft">concept &#160;</td><td class="memItemRight"><a class="el" href="conceptfe_1_1VLAed.html">VLAed</a></td></tr>
@@ -300,7 +303,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:afac59de7492b799676f945d5310e5c10 template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#afac59de7492b799676f945d5310e5c10">PathMap</a> = ankerl::unordered_dense::segmented_map&lt;std::filesystem::path, V, <a class="el" href="structfe_1_1PathHash.html">PathHash</a>&gt;</td></tr>
 <tr class="memdesc:afac59de7492b799676f945d5310e5c10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maps a <span class="tt">std::filesystem::path</span> to <code class="param">V</code>.  <br /></td></tr>
 <tr class="memitem:a1424a7cfd0899cd65ae4acb44fe6886d" id="r_a1424a7cfd0899cd65ae4acb44fe6886d"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a1424a7cfd0899cd65ae4acb44fe6886d">u128</a> = <a class="el" href="classfe_1_1UInt128.html">UInt128</a></td></tr>
-<tr class="memdesc:a1424a7cfd0899cd65ae4acb44fe6886d"><td class="mdescLeft">&#160;</td><td class="mdescRight">No native unsigned 128-bit integer available: fall back to <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">fe::UInt128</a>.  <br /></td></tr>
+<tr class="memdesc:a1424a7cfd0899cd65ae4acb44fe6886d"><td class="mdescLeft">&#160;</td><td class="mdescRight">No native unsigned 128-bit integer available - or <span class="tt">FE_NO_INT128</span> is defined to test the fallback: use <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">fe::UInt128</a> instead.  <br /></td></tr>
 <tr class="memitem:a6ad23aaf34f135222c77e8318e302766" id="r_a6ad23aaf34f135222c77e8318e302766"><td class="memTemplParams" colspan="2">template&lt;class Set&gt; </td></tr>
 <tr class="memitem:a6ad23aaf34f135222c77e8318e302766 template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a6ad23aaf34f135222c77e8318e302766">BFSWorklist</a> = <a class="el" href="classfe_1_1Worklist.html">Worklist</a>&lt;Set, <a class="el" href="classfe_1_1VectorQueue.html">VectorQueue</a>&lt;detail::WorklistElem&lt;Set&gt;&gt;&gt;</td></tr>
 <tr class="memitem:a5a41d580caea2a76244072823f837135" id="r_a5a41d580caea2a76244072823f837135"><td class="memTemplParams" colspan="2">template&lt;class Set&gt; </td></tr>
@@ -336,9 +339,12 @@ Functions</h2></td></tr>
 <tr class="memitem:a653a3eb512f7610b2449a4546f7e335d template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a653a3eb512f7610b2449a4546f7e335d">StreamFn</a> (F) -&gt; StreamFn&lt; F &gt;</td></tr>
 <tr class="memitem:afdda5f81a682643effc4dd73321bc737" id="r_afdda5f81a682643effc4dd73321bc737"><td class="memTemplParams" colspan="2">template&lt;class R&gt; </td></tr>
 <tr class="memitem:afdda5f81a682643effc4dd73321bc737 template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#afdda5f81a682643effc4dd73321bc737">Join</a> (R &amp;&amp;, std::string_view=&quot;, &quot;) -&gt; Join&lt; R &gt;</td></tr>
-<tr class="memitem:abf157d266c33cbe9981f19021fbf6264" id="r_abf157d266c33cbe9981f19021fbf6264"><td class="memTemplParams" colspan="2">template&lt;std::integral T&gt; </td></tr>
-<tr class="memitem:abf157d266c33cbe9981f19021fbf6264 template"><td class="memItemLeft">constexpr size_t&#160;</td><td class="memItemRight"><a class="el" href="#abf157d266c33cbe9981f19021fbf6264">hash_combine</a> (size_t seed, T v) noexcept</td></tr>
-<tr class="memdesc:abf157d266c33cbe9981f19021fbf6264"><td class="mdescLeft">&#160;</td><td class="mdescRight">Folds <code class="param">v</code> into <code class="param">seed</code> like <span class="tt">ankerl::unordered_dense</span> hashes a tuple: one 128-bit multiply, halves xored.  <br /></td></tr>
+<tr class="memitem:ae253154ac87002fad0b14b91041768bd" id="r_ae253154ac87002fad0b14b91041768bd"><td class="memTemplParams" colspan="2">template&lt;std::integral T&gt; <br />
+requires (sizeof(T) &lt;= sizeof(uint64_t))</td></tr>
+<tr class="memitem:ae253154ac87002fad0b14b91041768bd template"><td class="memItemLeft">constexpr size_t&#160;</td><td class="memItemRight"><a class="el" href="#ae253154ac87002fad0b14b91041768bd">hash_combine</a> (size_t seed, T v) noexcept</td></tr>
+<tr class="memdesc:ae253154ac87002fad0b14b91041768bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Folds <code class="param">v</code> into <code class="param">seed</code> like <span class="tt">ankerl::unordered_dense</span> hashes a tuple: one 128-bit multiply, halves xored.  <br /></td></tr>
+<tr class="memitem:ac98d61592ec10ca0e4bb6864286b4bf4" id="r_ac98d61592ec10ca0e4bb6864286b4bf4"><td class="memItemLeft">constexpr size_t&#160;</td><td class="memItemRight"><a class="el" href="#ac98d61592ec10ca0e4bb6864286b4bf4">hash_combine</a> (size_t seed, <a class="el" href="#a1424a7cfd0899cd65ae4acb44fe6886d">u128</a> v) noexcept</td></tr>
+<tr class="memdesc:ac98d61592ec10ca0e4bb6864286b4bf4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Folds both halves of <code class="param">v</code> into <code class="param">seed</code>.  <br /></td></tr>
 <tr class="memitem:a277b29212ca549a80257afb36b25209b" id="r_a277b29212ca549a80257afb36b25209b"><td class="memTemplParams" colspan="2">template&lt;class T&gt; </td></tr>
 <tr class="memitem:a277b29212ca549a80257afb36b25209b template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a277b29212ca549a80257afb36b25209b">Restore</a> (T &amp;, T) -&gt; Restore&lt; T &gt;</td></tr>
 <tr class="memdesc:a277b29212ca549a80257afb36b25209b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The primary template has no two-argument constructor to deduce this one from.  <br /></td></tr>
@@ -348,6 +354,12 @@ requires (N != std::dynamic_extent)</td></tr>
 <tr class="memitem:a66e2c981cd46243bfcccd1d43ed3d925" id="r_a66e2c981cd46243bfcccd1d43ed3d925"><td class="memTemplParams" colspan="2">template&lt;class T = std::logic_error, class... Args&gt; </td></tr>
 <tr class="memitem:a66e2c981cd46243bfcccd1d43ed3d925 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a66e2c981cd46243bfcccd1d43ed3d925">throwf</a> (<a class="el" href="namespacefe_1_1term.html#aa1e2ea2aa40fc5132b2c7364ee4467d8">cite_string</a>&lt; Args... &gt; fmt, Args &amp;&amp;... args)</td></tr>
 <tr class="memdesc:a66e2c981cd46243bfcccd1d43ed3d925"><td class="mdescLeft">&#160;</td><td class="mdescRight">&lt;  <br /></td></tr>
+<tr class="memitem:a089e6d85d790e30f4a21e80dc3aafadf" id="r_a089e6d85d790e30f4a21e80dc3aafadf"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:a089e6d85d790e30f4a21e80dc3aafadf template"><td class="memItemLeft">constexpr std::to_chars_result&#160;</td><td class="memItemRight"><a class="el" href="#a089e6d85d790e30f4a21e80dc3aafadf">to_chars</a> (char *first, char *last, T x, int base=10) noexcept</td></tr>
+<tr class="memdesc:a089e6d85d790e30f4a21e80dc3aafadf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Like <span class="tt">std::to_chars</span> for an unsigned integer; <code class="param">base</code> must be in <span class="tt">[2, 36]</span>.  <br /></td></tr>
+<tr class="memitem:a6910d851434338e71c08c06741320cf1" id="r_a6910d851434338e71c08c06741320cf1"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:a6910d851434338e71c08c06741320cf1 template"><td class="memItemLeft">constexpr std::from_chars_result&#160;</td><td class="memItemRight"><a class="el" href="#a6910d851434338e71c08c06741320cf1">from_chars</a> (const char *first, const char *last, T &amp;value, int base=10) noexcept</td></tr>
+<tr class="memdesc:a6910d851434338e71c08c06741320cf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Like <span class="tt">std::from_chars</span> for an unsigned integer: no sign, no base prefix; <code class="param">base</code> must be in <span class="tt">[2, 36]</span>.  <br /></td></tr>
 <tr class="memitem:a93eda7673ac1b39525af9d0fad6e6fb7" id="r_a93eda7673ac1b39525af9d0fad6e6fb7"><td class="memTemplParams" colspan="2">template&lt;class... Args&gt; </td></tr>
 <tr class="memitem:a93eda7673ac1b39525af9d0fad6e6fb7 template"><td class="memItemLeft"><a class="el" href="classfe_1_1term_1_1Cited.html">Cited</a>&#160;</td><td class="memItemRight"><a class="el" href="#a93eda7673ac1b39525af9d0fad6e6fb7">format_cite</a> (<a class="el" href="namespacefe_1_1term.html#aa1e2ea2aa40fc5132b2c7364ee4467d8">cite_string</a>&lt; Args... &gt; fmt, Args &amp;&amp;... args)</td></tr>
 <tr class="memdesc:a93eda7673ac1b39525af9d0fad6e6fb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">&lt;  <br /></td></tr>
@@ -406,6 +418,25 @@ requires std::ranges::common_range&lt;R&gt;</td></tr>
 <tr class="memitem:a3f771e8cbf2331225b93c010f3601cd5 template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3f771e8cbf2331225b93c010f3601cd5">Span</a> (Vec &amp;) -&gt; Span&lt; typename Vec::value_type, std::dynamic_extent &gt;</td></tr>
 <tr class="memitem:aaba37687c8d9677ad78b7b418c0b6505" id="r_aaba37687c8d9677ad78b7b418c0b6505"><td class="memTemplParams" colspan="2">template&lt;Vectorlike Vec&gt; </td></tr>
 <tr class="memitem:aaba37687c8d9677ad78b7b418c0b6505 template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aaba37687c8d9677ad78b7b418c0b6505">Span</a> (const Vec &amp;) -&gt; Span&lt; const typename Vec::value_type, std::dynamic_extent &gt;</td></tr>
+<tr id="func-members-5" class="groupHeader"><td colspan="2"><div class="groupHeader">u128 Helpers</div></td></tr>
+<tr><td colspan="2" class="ititle"><div class="groupText"><p>These work alike for a native <a class="el" href="#a1424a7cfd0899cd65ae4acb44fe6886d" title="No native unsigned 128-bit integer available - or FE_NO_INT128 is defined to test the fallback: use f...">fe::u128</a> and for <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">fe::UInt128</a>.</p>
+<dl class="section note"><dt>Note</dt><dd>Neither has an <span class="tt">operator&lt;&lt;</span> for <span class="tt">std::ostream</span>, nor a useful <span class="tt">std::hash</span>: use <span class="tt">std::format</span> and <a class="el" href="hash_8h.html">fe/hash.h</a>. </dd></dl>
+</div></td></tr>
+<tr class="memitem:a4398b5c8ea7b9de1d9a9ef219115866f" id="r_a4398b5c8ea7b9de1d9a9ef219115866f"><td class="memItemLeft">constexpr <a class="el" href="#a1424a7cfd0899cd65ae4acb44fe6886d">u128</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4398b5c8ea7b9de1d9a9ef219115866f">make_u128</a> (uint64_t hi, uint64_t lo) noexcept</td></tr>
+<tr class="memdesc:a4398b5c8ea7b9de1d9a9ef219115866f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Yields <span class="tt">hi * 2^64 + lo</span>.  <br /></td></tr>
+<tr id="func-members-6" class="groupHeader"><td colspan="2"><div class="groupHeader">Bit Manipulation</div></td></tr>
+<tr><td colspan="2" class="ititle"><div class="groupText"><p>The counterparts of <span class="tt">&lt;bit&gt;</span>. </p>
+</div></td></tr>
+<tr class="memitem:aa4c14a2dc443bf0df5da642014d89008" id="r_aa4c14a2dc443bf0df5da642014d89008"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:aa4c14a2dc443bf0df5da642014d89008 template"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#aa4c14a2dc443bf0df5da642014d89008">countl_zero</a> (T x) noexcept</td></tr>
+<tr class="memitem:a731ac5282e881bf7c83161ca0aa5cd7c" id="r_a731ac5282e881bf7c83161ca0aa5cd7c"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:a731ac5282e881bf7c83161ca0aa5cd7c template"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a731ac5282e881bf7c83161ca0aa5cd7c">countr_zero</a> (T x) noexcept</td></tr>
+<tr class="memitem:ae33fb7537a6732d548ed141aa9695bcb" id="r_ae33fb7537a6732d548ed141aa9695bcb"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:ae33fb7537a6732d548ed141aa9695bcb template"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#ae33fb7537a6732d548ed141aa9695bcb">popcount</a> (T x) noexcept</td></tr>
+<tr class="memitem:a6be6d7ceb0e7f7a732d51a4d49cccecd" id="r_a6be6d7ceb0e7f7a732d51a4d49cccecd"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:a6be6d7ceb0e7f7a732d51a4d49cccecd template"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a6be6d7ceb0e7f7a732d51a4d49cccecd">bit_width</a> (T x) noexcept</td></tr>
+<tr class="memitem:a9dd7fc33fe0931e8e018f72ab8cec3e1" id="r_a9dd7fc33fe0931e8e018f72ab8cec3e1"><td class="memTemplParams" colspan="2">template&lt;Unsigned128 T&gt; </td></tr>
+<tr class="memitem:a9dd7fc33fe0931e8e018f72ab8cec3e1 template"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a9dd7fc33fe0931e8e018f72ab8cec3e1">has_single_bit</a> (T x) noexcept</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -557,7 +588,7 @@ template&lt;class V&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="hash_8h_source.html#l00059">59</a> of file <a class="el" href="hash_8h_source.html">hash.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="hash_8h_source.html#l00068">68</a> of file <a class="el" href="hash_8h_source.html">hash.h</a>.</p>
 
 </div>
 </div>
@@ -573,7 +604,7 @@ template&lt;class V&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="hash_8h_source.html#l00060">60</a> of file <a class="el" href="hash_8h_source.html">hash.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="hash_8h_source.html#l00069">69</a> of file <a class="el" href="hash_8h_source.html">hash.h</a>.</p>
 
 </div>
 </div>
@@ -623,9 +654,9 @@ template&lt;class V&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>No native unsigned 128-bit integer available: fall back to <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">fe::UInt128</a>. </p>
+<p>No native unsigned 128-bit integer available - or <span class="tt">FE_NO_INT128</span> is defined to test the fallback: use <a class="el" href="classfe_1_1UInt128.html" title="Portable unsigned 128-bit integer with wrap-around semantics.">fe::UInt128</a> instead. </p>
 
-<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00146">146</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00174">174</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
 
 </div>
 </div>
@@ -804,6 +835,39 @@ requires std::ranges::common_range&lt;R&gt;</div>
 
 </div>
 </div>
+<a id="a6be6d7ceb0e7f7a732d51a4d49cccecd" name="a6be6d7ceb0e7f7a732d51a4d49cccecd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6be6d7ceb0e7f7a732d51a4d49cccecd">&#9670;&#160;</a></span>bit_width()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Unsigned128 T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int fe::bit_width </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00207">207</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+
+<p class="reference">References <a class="el" href="uint128_8h_source.html#l00207">bit_width()</a>, and <a class="el" href="uint128_8h_source.html#l00193">countl_zero()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="uint128_8h_source.html#l00207">bit_width()</a>.</p>
+
+</div>
+</div>
 <a id="a23c050efc089d138baaefe04d33562f6" name="a23c050efc089d138baaefe04d33562f6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a23c050efc089d138baaefe04d33562f6">&#9670;&#160;</a></span>bitcast_resize()</h2>
 
@@ -871,6 +935,72 @@ requires (std::is_trivially_copyable_v&lt;S&gt; &amp;&amp; std::is_trivially_cop
 <p class="reference">References <a class="el" href="assert_8h_source.html#l00012">breakpoint()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="assert_8h_source.html#l00012">breakpoint()</a>, and <a class="el" href="classfe_1_1Log.html#a3d38295eecbc510b2b4f1d81842dc73d">fe::Log::level2color()</a>.</p>
+
+</div>
+</div>
+<a id="aa4c14a2dc443bf0df5da642014d89008" name="aa4c14a2dc443bf0df5da642014d89008"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4c14a2dc443bf0df5da642014d89008">&#9670;&#160;</a></span>countl_zero()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Unsigned128 T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int fe::countl_zero </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00193">193</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+
+<p class="reference">References <a class="el" href="uint128_8h_source.html#l00193">countl_zero()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="uint128_8h_source.html#l00207">bit_width()</a>, and <a class="el" href="uint128_8h_source.html#l00193">countl_zero()</a>.</p>
+
+</div>
+</div>
+<a id="a731ac5282e881bf7c83161ca0aa5cd7c" name="a731ac5282e881bf7c83161ca0aa5cd7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a731ac5282e881bf7c83161ca0aa5cd7c">&#9670;&#160;</a></span>countr_zero()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Unsigned128 T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int fe::countr_zero </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00198">198</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+
+<p class="reference">References <a class="el" href="uint128_8h_source.html#l00198">countr_zero()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="uint128_8h_source.html#l00198">countr_zero()</a>.</p>
 
 </div>
 </div>
@@ -947,6 +1077,55 @@ template&lt;class... Args&gt; </div>
 
 </div>
 </div>
+<a id="a6910d851434338e71c08c06741320cf1" name="a6910d851434338e71c08c06741320cf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6910d851434338e71c08c06741320cf1">&#9670;&#160;</a></span>from_chars()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Unsigned128 T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::from_chars_result fe::from_chars </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>first</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>last</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>base</em></span><span class="paramdefsep"> = </span><span class="paramdefval">10</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Like <span class="tt">std::from_chars</span> for an unsigned integer: no sign, no base prefix; <code class="param">base</code> must be in <span class="tt">[2, 36]</span>. </p>
+
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00235">235</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+
+<p class="reference">References <a class="el" href="uint128_8h_source.html#l00235">from_chars()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="uint128_8h_source.html#l00235">from_chars()</a>, and <a class="el" href="uint128_8h_source.html#l00264">fe::literals::operator&quot;&quot;_u128()</a>.</p>
+
+</div>
+</div>
 <a id="a5930d90304ddc84c5adaa03126bd277c" name="a5930d90304ddc84c5adaa03126bd277c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5930d90304ddc84c5adaa03126bd277c">&#9670;&#160;</a></span>get()</h2>
 
@@ -1019,13 +1198,47 @@ template&lt;<a class="el" href="conceptfe_1_1BitEnum.html">fe::BitEnum</a> E&gt;
 
 </div>
 </div>
-<a id="abf157d266c33cbe9981f19021fbf6264" name="abf157d266c33cbe9981f19021fbf6264"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abf157d266c33cbe9981f19021fbf6264">&#9670;&#160;</a></span>hash_combine()</h2>
+<a id="a9dd7fc33fe0931e8e018f72ab8cec3e1" name="a9dd7fc33fe0931e8e018f72ab8cec3e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9dd7fc33fe0931e8e018f72ab8cec3e1">&#9670;&#160;</a></span>has_single_bit()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;std::integral T&gt; </div>
+template&lt;Unsigned128 T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool fe::has_single_bit </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00211">211</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+
+<p class="reference">References <a class="el" href="uint128_8h_source.html#l00211">has_single_bit()</a>, and <a class="el" href="uint128_8h_source.html#l00203">popcount()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="uint128_8h_source.html#l00211">has_single_bit()</a>.</p>
+
+</div>
+</div>
+<a id="ae253154ac87002fad0b14b91041768bd" name="ae253154ac87002fad0b14b91041768bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae253154ac87002fad0b14b91041768bd">&#9670;&#160;</a></span>hash_combine() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::integral T&gt; <br />
+requires (sizeof(T) &lt;= sizeof(uint64_t))</div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -1050,15 +1263,50 @@ template&lt;std::integral T&gt; </div>
 
 <p>Folds <code class="param">v</code> into <code class="param">seed</code> like <span class="tt">ankerl::unordered_dense</span> hashes a tuple: one 128-bit multiply, halves xored. </p>
 <p>Each step avalanches, so a chain needs no finalizer and suits a hasher that declares <span class="tt">is_avalanching</span>. Seed a chain with <span class="tt">0</span>: </p><div class="fragment"><div class="line"><span class="keywordtype">size_t</span> h = 0;</div>
-<div class="line"><span class="keywordflow">for</span> (<span class="keyword">auto</span> elem : elems) h = <a class="code hl_function" href="#abf157d266c33cbe9981f19021fbf6264">fe::hash_combine</a>(h, elem);</div>
-<div class="ttc" id="anamespacefe_html_abf157d266c33cbe9981f19021fbf6264"><div class="ttname"><a href="#abf157d266c33cbe9981f19021fbf6264">fe::hash_combine</a></div><div class="ttdeci">constexpr size_t hash_combine(size_t seed, T v) noexcept</div><div class="ttdoc">Folds v into seed like ankerl::unordered_dense hashes a tuple: one 128-bit multiply,...</div><div class="ttdef"><b>Definition</b> <a href="hash_8h_source.html#l00026">hash.h:26</a></div></div>
+<div class="line"><span class="keywordflow">for</span> (<span class="keyword">auto</span> elem : elems) h = <a class="code hl_function" href="#ae253154ac87002fad0b14b91041768bd">fe::hash_combine</a>(h, elem);</div>
+<div class="ttc" id="anamespacefe_html_ae253154ac87002fad0b14b91041768bd"><div class="ttname"><a href="#ae253154ac87002fad0b14b91041768bd">fe::hash_combine</a></div><div class="ttdeci">constexpr size_t hash_combine(size_t seed, T v) noexcept</div><div class="ttdoc">Folds v into seed like ankerl::unordered_dense hashes a tuple: one 128-bit multiply,...</div><div class="ttdef"><b>Definition</b> <a href="hash_8h_source.html#l00028">hash.h:28</a></div></div>
 </div><!-- fragment --> <dl class="section note"><dt>Note</dt><dd>These hashes are <em>not</em> stable: they differ between 32- and 64-bit builds and may change between fe releases. Never serialize them and never rely on the iteration order they induce. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="hash_8h_source.html#l00026">26</a> of file <a class="el" href="hash_8h_source.html">hash.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="hash_8h_source.html#l00028">28</a> of file <a class="el" href="hash_8h_source.html">hash.h</a>.</p>
 
-<p class="reference">References <a class="el" href="hash_8h_source.html#l00026">hash_combine()</a>.</p>
+<p class="reference">References <a class="el" href="hash_8h_source.html#l00028">hash_combine()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="bitset_8h_source.html#l00278">fe::Bitset::hash()</a>, <a class="el" href="hash_8h_source.html#l00026">hash_combine()</a>, and <a class="el" href="xtrie_8h_source.html#l00130">fe::XTrie&lt; D, K, N &gt;::Data::Hash::operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="bitset_8h_source.html#l00278">fe::Bitset::hash()</a>, <a class="el" href="hash_8h_source.html#l00028">hash_combine()</a>, <a class="el" href="hash_8h_source.html#l00048">hash_combine()</a>, and <a class="el" href="xtrie_8h_source.html#l00130">fe::XTrie&lt; D, K, N &gt;::Data::Hash::operator()()</a>.</p>
+
+</div>
+</div>
+<a id="ac98d61592ec10ca0e4bb6864286b4bf4" name="ac98d61592ec10ca0e4bb6864286b4bf4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac98d61592ec10ca0e4bb6864286b4bf4">&#9670;&#160;</a></span>hash_combine() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t fe::hash_combine </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>seed</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a1424a7cfd0899cd65ae4acb44fe6886d">u128</a></td>          <td class="paramname"><span class="paramname"><em>v</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Folds both halves of <code class="param">v</code> into <code class="param">seed</code>. </p>
+
+<p class="definition">Definition at line <a class="el" href="hash_8h_source.html#l00048">48</a> of file <a class="el" href="hash_8h_source.html">hash.h</a>.</p>
+
+<p class="reference">References <a class="el" href="hash_8h_source.html#l00028">hash_combine()</a>.</p>
 
 </div>
 </div>
@@ -1155,6 +1403,43 @@ template&lt;class R&gt; </div>
 <p class="reference">References <a class="el" href="container_8h_source.html#l00045">lookup()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="container_8h_source.html#l00045">lookup()</a>.</p>
+
+</div>
+</div>
+<a id="a4398b5c8ea7b9de1d9a9ef219115866f" name="a4398b5c8ea7b9de1d9a9ef219115866f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4398b5c8ea7b9de1d9a9ef219115866f">&#9670;&#160;</a></span>make_u128()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a1424a7cfd0899cd65ae4acb44fe6886d">u128</a> fe::make_u128 </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>hi</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>lo</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Yields <span class="tt">hi * 2^64 + lo</span>. </p>
+
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00183">183</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+
+<p class="reference">References <a class="el" href="uint128_8h_source.html#l00183">make_u128()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="uint128_8h_source.html#l00183">make_u128()</a>.</p>
 
 </div>
 </div>
@@ -1281,6 +1566,39 @@ template&lt;Stacklike S&gt; </div>
 <p class="reference">References <a class="el" href="container_8h_source.html#l00027">pop()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="container_8h_source.html#l00035">pop()</a>, <a class="el" href="container_8h_source.html#l00027">pop()</a>, and <a class="el" href="worklist_8h_source.html#l00089">fe::Worklist&lt; Set, C &gt;::pop()</a>.</p>
+
+</div>
+</div>
+<a id="ae33fb7537a6732d548ed141aa9695bcb" name="ae33fb7537a6732d548ed141aa9695bcb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae33fb7537a6732d548ed141aa9695bcb">&#9670;&#160;</a></span>popcount()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Unsigned128 T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int fe::popcount </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00203">203</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+
+<p class="reference">References <a class="el" href="uint128_8h_source.html#l00203">popcount()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="uint128_8h_source.html#l00211">has_single_bit()</a>, and <a class="el" href="uint128_8h_source.html#l00203">popcount()</a>.</p>
 
 </div>
 </div>
@@ -1495,6 +1813,55 @@ template&lt;class T = std::logic_error, class... Args&gt; </div>
 <p class="reference">References <a class="el" href="term_8h_source.html#l00053">fe::term::Red</a>, <a class="el" href="namespacefe_1_1term.html#aedc72cd2cb9b72c919afeedce535d935">fe::term::render_cite()</a>, <a class="el" href="term_8h_source.html#l00061">fe::term::Reset</a>, and <a class="el" href="term_8h_source.html#l00274">throwf()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="cast_8h_source.html#l00052">fe::RuntimeCast::expect()</a>, and <a class="el" href="term_8h_source.html#l00274">throwf()</a>.</p>
+
+</div>
+</div>
+<a id="a089e6d85d790e30f4a21e80dc3aafadf" name="a089e6d85d790e30f4a21e80dc3aafadf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a089e6d85d790e30f4a21e80dc3aafadf">&#9670;&#160;</a></span>to_chars()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Unsigned128 T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::to_chars_result fe::to_chars </td>
+          <td>(</td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>first</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>last</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>base</em></span><span class="paramdefsep"> = </span><span class="paramdefval">10</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Like <span class="tt">std::to_chars</span> for an unsigned integer; <code class="param">base</code> must be in <span class="tt">[2, 36]</span>. </p>
+
+<p class="definition">Definition at line <a class="el" href="uint128_8h_source.html#l00218">218</a> of file <a class="el" href="uint128_8h_source.html">uint128.h</a>.</p>
+
+<p class="reference">References <a class="el" href="uint128_8h_source.html#l00218">to_chars()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="uint128_8h_source.html#l00218">to_chars()</a>.</p>
 
 </div>
 </div>
