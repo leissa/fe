@@ -101,7 +101,7 @@ var NAVTREEINDEX =
 "classfe_1_1SrcMap.html#acfb223ff98a9a1289a29c729969c7693",
 "classfe_1_1VectorQueue.html#a364830dd1fa865d3b6102c508a892ee9",
 "error_8h.html",
-"namespaces.html",
+"namespacemembers_vars.html",
 "structfe_1_1StrHash.html#adedf42ba238021965123237b0fbd240d"
 ];
 

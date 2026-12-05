@@ -6,5 +6,6 @@ var searchData=
   ['hash_3',['hash',['../classfe_1_1Bitset.html#a7b1fd3d5425bee0594909518be33ee04',1,'fe::Bitset']]],
   ['hash_5fcombine_4',['hash_combine',['../namespacefe.html#ae253154ac87002fad0b14b91041768bd',1,'fe::hash_combine(size_t seed, T v) noexcept'],['../namespacefe.html#ac98d61592ec10ca0e4bb6864286b4bf4',1,'fe::hash_combine(size_t seed, u128 v) noexcept']]],
   ['header_5',['header',['../classfe_1_1Diag.html#a22f35afdb6e78b658af599a6164c7af6',1,'fe::Diag']]],
-  ['help_6',['help',['../classfe_1_1Cli.html#a2cff8ecb42aa9c5151ce67ffc0a4bfda',1,'fe::Cli::help(bool &amp;target, std::string sname=&quot;-h&quot;, std::string lname=&quot;--help&quot;)'],['../classfe_1_1Cli.html#a64dd10a0ba8294a71e26371359762c1e',1,'fe::Cli::help(std::ostream &amp;) const']]]
+  ['headless_6',['headless',['../namespacefe_1_1sys.html#a65ef22c964e89c5cc572dad9ee7fe623',1,'fe::sys']]],
+  ['help_7',['help',['../classfe_1_1Cli.html#a2cff8ecb42aa9c5151ce67ffc0a4bfda',1,'fe::Cli::help(bool &amp;target, std::string sname=&quot;-h&quot;, std::string lname=&quot;--help&quot;)'],['../classfe_1_1Cli.html#a64dd10a0ba8294a71e26371359762c1e',1,'fe::Cli::help(std::ostream &amp;) const']]]
 ];

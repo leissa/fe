@@ -1,5 +1,6 @@
 var NAVTREEINDEX7 =
 {
+"namespacemembers_vars.html":[10,1,2],
 "namespaces.html":[10,0],
 "namespacestd.html":[10,0,1],
 "namespacestd.html#ae7ea1ac935d568b31d413ae7f70c14fe":[13,0,1,26,2,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "structfe_1_1StrHash.html#a5a50392d8a83196e6210272beb812e91":[10,0,0,41,2],
 "structfe_1_1StrHash.html#a5a50392d8a83196e6210272beb812e91":[12,0,0,39,2],
 "structfe_1_1StrHash.html#a60ce37b83dafe883e98bd914d5a32dbb":[10,0,0,41,1],
-"structfe_1_1StrHash.html#a60ce37b83dafe883e98bd914d5a32dbb":[12,0,0,39,1],
-"structfe_1_1StrHash.html#adedf42ba238021965123237b0fbd240d":[10,0,0,41,0]
+"structfe_1_1StrHash.html#a60ce37b83dafe883e98bd914d5a32dbb":[12,0,0,39,1]
 };

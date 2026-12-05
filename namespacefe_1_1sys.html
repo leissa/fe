@@ -186,6 +186,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a91c3da750e427d6d5e3e9921f1ec2f50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executes the x86 instruction <span class="tt"><a class="el" href="#a91c3da750e427d6d5e3e9921f1ec2f50" title="Executes the x86 instruction cpuid with leaf (eax) and subleaf 0 (ecx).">cpuid</a></span> with <code class="param">leaf</code> (<span class="tt">eax</span>) and subleaf 0 (<span class="tt">ecx</span>).  <br /></td></tr>
 <tr class="memitem:a2b5fd04fba1c95bb502ef87ab95e598b" id="r_a2b5fd04fba1c95bb502ef87ab95e598b"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a2b5fd04fba1c95bb502ef87ab95e598b">escape</a> (const std::filesystem::path &amp;path)</td></tr>
 <tr class="memdesc:a2b5fd04fba1c95bb502ef87ab95e598b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the <code class="param">path</code> as <span class="tt">std::string</span> and escapes all whitespaces with backslash.  <br /></td></tr>
+<tr class="memitem:a65ef22c964e89c5cc572dad9ee7fe623" id="r_a65ef22c964e89c5cc572dad9ee7fe623"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a65ef22c964e89c5cc572dad9ee7fe623">headless</a> ()</td></tr>
+<tr class="memdesc:a65ef22c964e89c5cc572dad9ee7fe623"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reports a failed <span class="tt">assert</span>, a debug CRT check, <span class="tt">abort</span>, and a crash on <span class="tt">stderr</span> rather than in a modal dialog.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -288,6 +290,30 @@ Variables</h2></td></tr>
 <p class="reference">References <a class="el" href="#a16f6555d46bc26959287262fd1dbb197">find_cmd()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="#a16f6555d46bc26959287262fd1dbb197">find_cmd()</a>.</p>
+
+</div>
+</div>
+<a id="a65ef22c964e89c5cc572dad9ee7fe623" name="a65ef22c964e89c5cc572dad9ee7fe623"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65ef22c964e89c5cc572dad9ee7fe623">&#9670;&#160;</a></span>headless()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void fe::sys::headless </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reports a failed <span class="tt">assert</span>, a debug CRT check, <span class="tt">abort</span>, and a crash on <span class="tt">stderr</span> rather than in a modal dialog. </p>
+<p>Call it first thing in <span class="tt">main</span> of every tool and test that may run unattended, e.g. in CI. A no-op except on Windows. </p>
+
+<p class="reference">References <a class="el" href="#a65ef22c964e89c5cc572dad9ee7fe623">headless()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="#a65ef22c964e89c5cc572dad9ee7fe623">headless()</a>.</p>
 
 </div>
 </div>
