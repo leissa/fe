@@ -19,6 +19,7 @@
 #include <fe/ring.h>
 #include <fe/span.h>
 #include <fe/sym.h>
+#include <fe/sys.h>
 #include <fe/term.h>
 #include <fe/utf8.h>
 #include <fe/vector.h>
@@ -26,6 +27,8 @@
 #include <fe/worklist.h>
 
 using namespace std::literals;
+
+[[maybe_unused]] static const bool headless = (fe::sys::headless(), true);
 
 TEST_CASE("Arena") {
     fe::Arena arena;

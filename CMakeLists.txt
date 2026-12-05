@@ -62,6 +62,12 @@ if(MSVC)
     target_compile_options(fe PUBLIC /utf-8 /wd4146 /wd4245)
 endif()
 
+# PUBLIC, since fe::u128 must be the same type in fe and in everything that links it.
+option(FE_NO_INT128 "If ON, fe::u128 is the portable fe::UInt128 even where the compiler has a native one, as on MSVC." OFF)
+if(FE_NO_INT128)
+    target_compile_definitions(fe PUBLIC FE_NO_INT128)
+endif()
+
 # A distribution that packages unordered_dense on its own would otherwise conflict with our copy of its headers.
 option(FE_USE_SYSTEM_UNORDERED_DENSE "If ON, use an installed unordered_dense instead of the bundled one." OFF)
 

@@ -63,4 +63,9 @@ std::optional<std::array<uint32_t, 4>> cpuid(uint32_t leaf);
 /// Returns the @p path as `std::string` and escapes all whitespaces with backslash.
 std::string escape(const std::filesystem::path& path);
 
+/// Reports a failed `assert`, a debug CRT check, `abort`, and a crash on `stderr` rather than in a modal dialog.
+/// Call it first thing in `main` of every tool and test that may run unattended, e.g. in CI.
+/// A no-op except on Windows.
+void headless();
+
 } // namespace fe::sys

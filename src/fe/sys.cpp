@@ -11,6 +11,10 @@
 
 #ifdef _WIN32
 #    include <windows.h>
+#    ifdef _MSC_VER
+#        include <crtdbg.h>
+#    endif
+#    include <cstdlib>
 #    define popen  _popen
 #    define pclose _pclose
 #else // POSIX (macos / linux / BSD)
@@ -130,6 +134,20 @@ std::optional<std::array<uint32_t, 4>> cpuid([[maybe_unused]] uint32_t leaf) {
     return r;
 #else
     return {};
+#endif
+}
+
+void headless() {
+#ifdef _WIN32
+    SetErrorMode(SEM_FAILCRITICALERRORS | SEM_NOGPFAULTERRORBOX | SEM_NOOPENFILEERRORBOX);
+    _set_error_mode(_OUT_TO_STDERR);
+    _set_abort_behavior(0, _WRITE_ABORT_MSG | _CALL_REPORTFAULT);
+#    ifdef _MSC_VER
+    for ([[maybe_unused]] int type : {_CRT_WARN, _CRT_ERROR, _CRT_ASSERT}) {
+        _CrtSetReportMode(type, _CRTDBG_MODE_FILE | _CRTDBG_MODE_DEBUG);
+        _CrtSetReportFile(type, _CRTDBG_FILE_STDERR);
+    }
+#    endif
 #endif
 }
 
