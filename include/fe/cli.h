@@ -14,6 +14,8 @@
 #include <type_traits>
 #include <vector>
 
+#include "fe/vector.h"
+
 namespace fe {
 
 /// A small command-line parser for a single command - no subcommands.
@@ -22,7 +24,7 @@ namespace fe {
 /// ```
 /// bool show_help = false, verbose = false;
 /// std::string out, in;
-/// std::vector<std::string> plugins;
+/// fe::Vector<std::string> plugins;
 ///
 /// auto cli = fe::Cli("mim", "The MimIR compiler.")
 ///     .help(show_help)
@@ -38,8 +40,8 @@ namespace fe {
 /// A `bool` target - or a callable taking one - is a flag: it is set each time it occurs; a `bool` takes no hint at
 /// all, a callable an empty one.
 /// Any other one needs a hint, listed as `<hint>` in the help, and is assigned the value: a `std::string`, an integral
-/// type, a `std::vector` of those, or a callable, which may return a `std::string` to reject the value - a non-empty
-/// one becomes the error of Cli::parse.
+/// type, an fe::Vector or `std::vector` of those, or a callable, which may return a `std::string` to reject the value -
+/// a non-empty one becomes the error of Cli::parse.
 ///
 /// The parser understands `--name value`, `--name=value`, `-n value`, `-nvalue`, clustered short flags (`-abc`), and
 /// `--` to end option processing.
@@ -51,7 +53,7 @@ namespace fe {
 class Cli {
 public:
     using Row  = std::pair<std::string, std::string>;
-    using Rows = std::vector<Row>;
+    using Rows = Vector<Row>;
 
     Cli() = default;
     Cli(std::string prog, std::string descr = {})
@@ -83,7 +85,7 @@ public:
     }
 
     /// A positional argument; @p hint names it in the help as `<hint>`.
-    /// Bind a `std::vector` to soak up all remaining ones.
+    /// Bind a Vector to soak up all remaining ones.
     template<class T>
     Cli& arg(T& target, std::string hint, std::string descr = {}) {
         opt(target, std::move(hint), {}, {}, std::move(descr));
@@ -122,9 +124,10 @@ public:
 
 private:
     // clang-format off
-    /// `Vec<T>::Elem` is `T`'s element type, if `T` is a `std::vector`, and `T` itself otherwise.
-    template<class T> struct Vec                 { using Elem = T; static constexpr bool is = false; };
-    template<class T> struct Vec<std::vector<T>> { using Elem = T; static constexpr bool is = true;  };
+    /// `Vec<T>::Elem` is `T`'s element type, if `T` is a Vector or `std::vector`, and `T` itself otherwise.
+    template<class T>                    struct Vec                    { using Elem = T; static constexpr bool is = false; };
+    template<class T, size_t N, class A> struct Vec<Vector<T, N, A>>   { using Elem = T; static constexpr bool is = true;  };
+    template<class T, class A>           struct Vec<std::vector<T, A>> { using Elem = T; static constexpr bool is = true;  };
     // clang-format on
 
     template<class T>
@@ -182,7 +185,7 @@ private:
 
         std::string sname, lname, hint, descr, grp, dflt;
         std::function<std::string(std::string_view)> set;
-        bool multi = false; ///< Bound to a `std::vector` and hence soaks up any number of values.
+        bool multi = false; ///< Bound to a Vector and hence soaks up any number of values.
         size_t min = 0;
         size_t max = std::numeric_limits<size_t>::max();
         size_t num = 0;
@@ -196,13 +199,13 @@ private:
     std::string usage() const;
 
     /// Names of the Opt groups in the order they first occur; the default group is the empty name.
-    std::vector<std::string_view> grps() const;
+    Vector<std::string_view> grps() const;
 
     Opt* find(std::string_view name);
 
     std::string prog_, descr_, epilog_, grp_;
-    std::vector<Opt> opts_;
-    std::vector<Section> sections_;
+    Vector<Opt> opts_;
+    Vector<Section> sections_;
 
     friend std::ostream& operator<<(std::ostream& os, const Cli& cli) { return cli.help(os), os; }
 };

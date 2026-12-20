@@ -4,13 +4,14 @@
 #include <doctest/doctest.h>
 #include <fe/cli.h>
 #include <fe/term.h>
+#include <fe/vector.h>
 
 using namespace std::literals;
 
 namespace {
 
 std::optional<std::string> parse(fe::Cli& cli, std::initializer_list<const char*> args) {
-    auto argv = std::vector<const char*>(args);
+    auto argv = fe::Vector<const char*>(args);
     return cli.parse(int(argv.size()), argv.data());
 }
 
@@ -46,7 +47,7 @@ TEST_CASE("cli flags") {
 TEST_CASE("cli values") {
     std::string out;
     uint32_t num = 5;
-    std::vector<std::string> plugins;
+    fe::Vector<std::string> plugins;
     std::vector<uint32_t> gids;
     std::string mode;
     auto set_mode = [&](const std::string& s) { mode = s; };
@@ -63,7 +64,7 @@ TEST_CASE("cli values") {
         CHECK(out == "x.txt");
         CHECK(num == 7);
         CHECK(mode == "tree");
-        CHECK(plugins == std::vector{"a"s, "b"s});
+        CHECK(plugins == fe::Vector<std::string>{"a", "b"});
         CHECK(gids == std::vector<uint32_t>{1, 2});
     }
 
@@ -94,7 +95,7 @@ TEST_CASE("cli values") {
 
 TEST_CASE("cli args") {
     std::string in;
-    std::vector<std::string> rest;
+    fe::Vector<std::string> rest;
 
     SUBCASE("one positional") {
         bool flag = false;
@@ -127,7 +128,7 @@ TEST_CASE("cli args") {
         auto cli = fe::Cli("t").arg(in, "first").arg(rest, "more");
         CHECK(!parse(cli, {"t", "a", "b", "c"}));
         CHECK(in == "a");
-        CHECK(rest == std::vector{"b"s, "c"s});
+        CHECK(rest == fe::Vector<std::string>{"b", "c"});
     }
 }
 
@@ -145,7 +146,7 @@ TEST_CASE("cli cardinality") {
     auto cli3 = fe::Cli("t").arg(in, "file").cardinality(1, 1);
     CHECK(parse(cli3, {"t"}) == "missing argument 'file'");
 
-    std::vector<std::string> rest;
+    fe::Vector<std::string> rest;
     auto cli4 = fe::Cli("t").arg(rest, "file").cardinality(0, 2);
     CHECK(parse(cli4, {"t", "a", "b", "c"}) == "argument 'file' must not occur more than 2 times");
 }

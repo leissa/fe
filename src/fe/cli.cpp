@@ -28,8 +28,8 @@ std::string Cli::usage() const {
     return s;
 }
 
-std::vector<std::string_view> Cli::grps() const {
-    std::vector<std::string_view> res;
+Vector<std::string_view> Cli::grps() const {
+    auto res = Vector<std::string_view>();
     for (const auto& o : opts_)
         if (!o.is_arg() && std::ranges::find(res, o.grp) == res.end()) res.emplace_back(o.grp);
     return res;
