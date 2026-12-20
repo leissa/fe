@@ -41,7 +41,7 @@ var searchData=
   ['row_38',['row',['../classfe_1_1Src.html#ae5999ab785d5dfbe58ac84eb3ffc4988',1,'fe::Src']]],
   ['rowcol_39',['RowCol',['../structfe_1_1Loc.html#aa6449f6dc2688387c0e8ed8dc2112858a7502f49b96355b382b103f0b2cd08312',1,'fe::Loc']]],
   ['rowcol_40',['rowcol',['../classfe_1_1Src.html#ae73eecf9ba170e53ae615cf58486af41',1,'fe::Src']]],
-  ['rows_41',['Rows',['../classfe_1_1Cli.html#a156ddac0230b9d51935aec97a6db295c',1,'fe::Cli']]],
+  ['rows_41',['Rows',['../classfe_1_1Cli.html#abafd97d036ad49f82388b77c95dfc3d4',1,'fe::Cli']]],
   ['rsubspan_42',['rsubspan',['../classfe_1_1Span.html#aeee1f2c26925661a2a4c47238aa2b9ac',1,'fe::Span::rsubspan(size_t i, size_t n=D) const noexcept'],['../classfe_1_1Span.html#ab53827d6bae574d32de93ef41a36c2e9',1,'fe::Span::rsubspan() const noexcept']]],
   ['run_43',['run',['../namespacefe_1_1sys.html#a102d53e2f25459ccf55e83003c8d5d43',1,'fe::sys']]],
   ['runtimecast_44',['RuntimeCast',['../classfe_1_1RuntimeCast.html',1,'fe']]]
