@@ -77,7 +77,7 @@ endif()
 target_link_libraries(fe PUBLIC $<BUILD_INTERFACE:svector::svector>)
 
 if(FE_USE_SYSTEM_UNORDERED_DENSE)
-    find_package(unordered_dense CONFIG REQUIRED)
+    find_package(unordered_dense CONFIG REQUIRED GLOBAL) # GLOBAL, so a parent project that links fe sees it too.
     target_link_libraries(fe PUBLIC unordered_dense::unordered_dense)
 else()
     if(NOT TARGET unordered_dense::unordered_dense)
